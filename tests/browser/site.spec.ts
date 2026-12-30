@@ -185,6 +185,14 @@ test('the two misspelled addresses still lead to the right page', async ({ page 
   await expect(page).toHaveURL('/resort/the-villas-at-disneys-grand-floridian-resort-and-spa');
 });
 
+test('the licenses of the packages and the font come with the site', async ({ page, request }) => {
+  await page.goto('/community');
+  const href = await page.getByRole('link', { name: 'their licenses' }).getAttribute('href');
+  const licenses = await (await request.get(href!)).text();
+  expect(licenses).toContain('react-dom');
+  expect(licenses).toContain('SIL OPEN FONT LICENSE');
+});
+
 test('an unknown address shows the not found page', async ({ page, problems }) => {
   const response = await page.goto('/resort/nowhere');
   expect(response?.status()).toBe(404);

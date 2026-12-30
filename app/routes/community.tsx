@@ -38,6 +38,13 @@ export default function CommunityPage() {
           <strong>Improve the site.</strong> Pick an open issue, or suggest something new.
         </li>
       </ul>
+      <p>
+        The site is built with the work of others. These are{' '}
+        <a className={link} href="/licenses.txt">
+          their licenses
+        </a>
+        .
+      </p>
       <p>Thank you for supporting the community!</p>
     </div>
   );

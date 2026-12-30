@@ -68,6 +68,8 @@ number. See [Contributing](CONTRIBUTING.md). Report security problems [in privat
 
 The code is available under the [MIT license](LICENSE). The license does not cover the resort
 photos, which belong to their owners and are not in this repository, or the DVC Trip Planner name
-and logo.
+and logo. The build writes the licenses of the packages and the font it uses to `licenses.txt`.
 
-DVC Trip Planner is not affiliated with The Walt Disney Company or Disney Vacation Club.
+The names Disney, Disney Vacation Club and those of the resorts belong to The Walt Disney Company. They
+are only used here to say which resort is meant. DVC Trip Planner is not affiliated with The Walt
+Disney Company or Disney Vacation Club.
