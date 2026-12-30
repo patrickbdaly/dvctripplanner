@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/logo-dark.svg">
+  <img src="docs/images/logo-light.svg" alt="" width="96" height="96">
+</picture>
+
 # DVC Trip Planner
 
 A points calculator and trip planner for Disney Vacation Club members. This is the React rebuild of
@@ -25,7 +30,8 @@ in Firefox and Safari's engine, run `npx playwright install webkit firefox` once
 
 The styling uses [Tailwind CSS](https://tailwindcss.com). The colours and the font are set at the
 top of `app/styles.css`, each colour with a light and a dark value. To change the brand, change the
-first seven colours there, the logo in `app/components/Logo.tsx` and the icons in `public`.
+first seven colours there, the logo in `app/components/Logo.tsx`, the icons in `public` and
+the pictures in `docs/images`.
 
 ## Hosting
 
