@@ -71,12 +71,10 @@ const menuLink = {
 function Menu() {
   return (
     <details className="group relative">
-      <summary
-        aria-label="Menu"
-        className="flex list-none items-center gap-1 rounded-lg p-2 text-sm font-medium hover:bg-brand-soft lg:px-3 [&::-webkit-details-marker]:hidden"
-      >
+      <summary className="flex list-none items-center gap-1 rounded-lg p-2 text-sm font-medium hover:bg-brand-soft lg:px-3 [&::-webkit-details-marker]:hidden">
         <span className="hidden lg:inline">Resorts</span>
         <Icon name="down" className="hidden size-4 group-open:rotate-180 lg:block" />
+        <span className="sr-only lg:hidden">Menu</span>
         <Icon name="menu" className="size-6 lg:hidden" />
       </summary>
       <nav

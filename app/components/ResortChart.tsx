@@ -30,7 +30,13 @@ function YearChart({ resort, year }: { resort: Resort; year: number }) {
   const showViews = resort.views.length > 1;
   const viewOf = (id: string) => resort.views.find((view) => view.id === id);
   return (
-    <div className={cx(card, 'overflow-x-auto')}>
+    // Focusable, so that the keyboard can scroll it on a small screen
+    <div
+      className={cx(card, 'overflow-x-auto')}
+      role="region"
+      aria-label={`${year} points chart`}
+      tabIndex={0}
+    >
       <table className="w-full border-separate border-spacing-0 text-center text-xs tabular-nums sm:text-sm">
         <caption className="p-4 text-left text-base font-bold">
           {year} vacation points per night
@@ -50,8 +56,7 @@ function YearChart({ resort, year }: { resort: Resort; year: number }) {
             </th>
             {resort.rooms.map((room) => (
               <th key={room.id} scope="colgroup" className={headCell} colSpan={room.views.length}>
-                {room.name}{' '}
-                <small className="block font-normal opacity-85">({room.description})</small>
+                {room.name} <small className="block font-normal">({room.description})</small>
               </th>
             ))}
           </tr>
