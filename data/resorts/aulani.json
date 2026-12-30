@@ -1,0 +1,75 @@
+{
+  "id": "aulani",
+  "name": "Aulani",
+  "fullName": "Aulani, Disney Vacation Club Villas, Ko Olina, Hawai'i",
+  "slug": "aulani-disney-vacation-club-villas-ko-olina-hawaii",
+  "location": "Hawaii",
+  "region": "hawaii",
+  "officialUrls": [
+    "https://disneyvacationclub.disney.go.com/destinations/list/us-hawaii/aulani-hawaii"
+  ],
+  "photo": {
+    "file": "disneytouristblog/aulani-01.jpg",
+    "alt": "night at aulani, disney vacation club villas, ko olina, hawaii",
+    "credit": "Tom Bricker/DisneyTouristBlog.com",
+    "creditUrl": "https://www.DisneyTouristBlog.com"
+  },
+  "views": [
+    { "id": "standard", "name": "Standard View", "shortName": "Standard", "code": "S" },
+    {
+      "id": "island",
+      "name": "Island Gardens View",
+      "shortName": "Island Gardens",
+      "code": "I"
+    },
+    {
+      "id": "poolside",
+      "name": "Poolside Gardens View",
+      "shortName": "Poolside Gardens",
+      "code": "P"
+    },
+    { "id": "ocean", "name": "Ocean View", "shortName": "Ocean", "code": "O" }
+  ],
+  "rooms": [
+    {
+      "id": "hotel",
+      "name": "Hotel Room",
+      "shortName": "H",
+      "sleeps": 4,
+      "description": "Sleeps up to 4",
+      "views": ["standard"]
+    },
+    {
+      "id": "studio",
+      "name": "Deluxe Studio",
+      "shortName": "ST",
+      "sleeps": 4,
+      "description": "Sleeps up to 4",
+      "views": ["standard", "island", "poolside", "ocean"]
+    },
+    {
+      "id": "1br",
+      "name": "One-Bedroom Villa",
+      "shortName": "1B",
+      "sleeps": 4,
+      "description": "Sleeps up to 4",
+      "views": ["standard", "island", "poolside", "ocean"]
+    },
+    {
+      "id": "2br",
+      "name": "Two-Bedroom Villa",
+      "shortName": "2B",
+      "sleeps": 9,
+      "description": "Sleeps up to 9",
+      "views": ["standard", "island", "poolside", "ocean"]
+    },
+    {
+      "id": "3br",
+      "name": "Three-Bedroom Grand Villa",
+      "shortName": "3B",
+      "sleeps": 12,
+      "description": "Sleeps up to 12",
+      "views": ["standard", "ocean"]
+    }
+  ]
+}

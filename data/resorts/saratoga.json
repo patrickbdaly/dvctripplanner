@@ -1,0 +1,68 @@
+{
+  "id": "saratoga",
+  "name": "Saratoga Springs",
+  "fullName": "Disney's Saratoga Springs Resort & Spa",
+  "slug": "disneys-saratoga-springs-resort-and-spa",
+  "location": "Orlando",
+  "region": "orlando",
+  "officialUrls": [
+    "https://disneyvacationclub.disney.go.com/destinations/list/florida/saratoga-springs-resort-and-spa"
+  ],
+  "photo": {
+    "file": "disneytouristblog/saratoga-01.jpg",
+    "alt": "colorful green buildings at disneys saratoga springs dvc resort and spa",
+    "credit": "Tom Bricker/DisneyTouristBlog.com",
+    "creditUrl": "https://www.DisneyTouristBlog.com"
+  },
+  "views": [
+    { "id": "standard", "name": "Standard View", "shortName": "Standard", "code": "S" },
+    {
+      "id": "preferred",
+      "name": "Preferred View",
+      "shortName": "Preferred",
+      "code": "P"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "studio",
+      "name": "Deluxe Studio",
+      "shortName": "ST",
+      "sleeps": 4,
+      "description": "Sleeps up to 4",
+      "views": ["standard", "preferred"]
+    },
+    {
+      "id": "1br",
+      "name": "One-Bedroom Villa",
+      "shortName": "1B",
+      "sleeps": 4,
+      "description": "Sleeps up to 4",
+      "views": ["standard", "preferred"]
+    },
+    {
+      "id": "2br",
+      "name": "Two-Bedroom Villa",
+      "shortName": "2B",
+      "sleeps": 8,
+      "description": "Sleeps up to 8",
+      "views": ["standard", "preferred"]
+    },
+    {
+      "id": "3br",
+      "name": "Three-Bedroom Grand Villa",
+      "shortName": "3B",
+      "sleeps": 12,
+      "description": "Sleeps up to 12",
+      "views": ["standard", "preferred"]
+    },
+    {
+      "id": "3brtree",
+      "name": "3BR Tree House Villa",
+      "shortName": "3BT",
+      "sleeps": 9,
+      "description": "Sleeps up to 9",
+      "views": ["preferred"]
+    }
+  ]
+}

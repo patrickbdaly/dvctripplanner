@@ -1,0 +1,52 @@
+{
+  "id": "oldkeywest",
+  "name": "Old Key West",
+  "fullName": "Disney's Old Key West Resort",
+  "slug": "disneys-old-key-west-resort",
+  "location": "Orlando",
+  "region": "orlando",
+  "officialUrls": [
+    "https://disneyvacationclub.disney.go.com/destinations/list/florida/old-key-west-resort"
+  ],
+  "photo": {
+    "file": "disneytouristblog/oldkeywest-01.jpg",
+    "alt": "boats docked on the water at disneys old key west dvc resort",
+    "credit": "Tom Bricker/DisneyTouristBlog.com",
+    "creditUrl": "https://www.DisneyTouristBlog.com"
+  },
+  "views": [{ "id": "default", "name": "", "shortName": "", "code": "" }],
+  "rooms": [
+    {
+      "id": "studio",
+      "name": "Deluxe Studio",
+      "shortName": "ST",
+      "sleeps": 4,
+      "description": "Sleeps up to 4",
+      "views": ["default"]
+    },
+    {
+      "id": "1br",
+      "name": "One-Bedroom Villa",
+      "shortName": "1B",
+      "sleeps": 5,
+      "description": "Sleeps up to 5",
+      "views": ["default"]
+    },
+    {
+      "id": "2br",
+      "name": "Two-Bedroom Villa",
+      "shortName": "2B",
+      "sleeps": 9,
+      "description": "Sleeps up to 9",
+      "views": ["default"]
+    },
+    {
+      "id": "3br",
+      "name": "Three-Bedroom Grand Villa",
+      "shortName": "3B",
+      "sleeps": 12,
+      "description": "Sleeps up to 12",
+      "views": ["default"]
+    }
+  ]
+}

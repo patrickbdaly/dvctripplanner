@@ -1,0 +1,60 @@
+{
+  "id": "copper",
+  "name": "Copper Creek",
+  "fullName": "Copper Creek Villas & Cabins at Disney's Wilderness Lodge",
+  "slug": "copper-creek-villas-and-cabins-at-disneys-wilderness-lodge",
+  "location": "Orlando",
+  "region": "orlando",
+  "officialUrls": [
+    "https://disneyvacationclub.disney.go.com/destinations/list/florida/copper-creek-villas-and-cabins"
+  ],
+  "photo": {
+    "file": "disneytouristblog/copper-01.jpg",
+    "alt": "night at the pool at the copper creek villas and cabins at disneys wilderness lodge dvc resort",
+    "credit": "Tom Bricker/DisneyTouristBlog.com",
+    "creditUrl": "https://www.DisneyTouristBlog.com"
+  },
+  "views": [{ "id": "default", "name": "", "shortName": "", "code": "" }],
+  "rooms": [
+    {
+      "id": "studio",
+      "name": "Deluxe Studio",
+      "shortName": "ST",
+      "sleeps": 4,
+      "description": "Sleeps up to 4",
+      "views": ["default"]
+    },
+    {
+      "id": "1br",
+      "name": "One-Bedroom Villa",
+      "shortName": "1B",
+      "sleeps": 4,
+      "description": "Sleeps up to 4",
+      "views": ["default"]
+    },
+    {
+      "id": "2br",
+      "name": "Two-Bedroom Villa",
+      "shortName": "2B",
+      "sleeps": 8,
+      "description": "Sleeps up to 8",
+      "views": ["default"]
+    },
+    {
+      "id": "3br",
+      "name": "Three-Bedroom Grand Villa",
+      "shortName": "3B",
+      "sleeps": 12,
+      "description": "Sleeps up to 12",
+      "views": ["default"]
+    },
+    {
+      "id": "2brcab",
+      "name": "Two-Bedroom Cabin",
+      "shortName": "2BCB",
+      "sleeps": 8,
+      "description": "Sleeps up to 8",
+      "views": ["default"]
+    }
+  ]
+}

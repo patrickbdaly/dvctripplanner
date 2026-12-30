@@ -1,0 +1,63 @@
+{
+  "id": "disneyland",
+  "name": "Disneyland Hotel",
+  "fullName": "The Villas at Disneyland Hotel",
+  "slug": "the-villas-at-disneyland-hotel",
+  "location": "California",
+  "region": "disneyland",
+  "officialUrls": [
+    "https://disneyvacationclub.disney.go.com/destinations/list/california/villas-at-disneyland-hotel"
+  ],
+  "views": [
+    { "id": "standard", "name": "Standard View", "shortName": "Standard", "code": "S" },
+    {
+      "id": "preferred",
+      "name": "Preferred View",
+      "shortName": "Preferred",
+      "code": "P"
+    },
+    { "id": "garden", "name": "Garden Room", "shortName": "Garden", "code": "G" }
+  ],
+  "rooms": [
+    {
+      "id": "duo",
+      "name": "Duo Studio",
+      "shortName": "D",
+      "sleeps": 2,
+      "description": "Sleeps up to 2",
+      "views": ["standard", "preferred", "garden"]
+    },
+    {
+      "id": "studio",
+      "name": "Deluxe Studio",
+      "shortName": "ST",
+      "sleeps": 4,
+      "description": "Sleeps up to 4",
+      "views": ["standard", "preferred", "garden"]
+    },
+    {
+      "id": "1br",
+      "name": "One-Bedroom Villa",
+      "shortName": "1B",
+      "sleeps": 5,
+      "description": "Sleeps up to 5",
+      "views": ["preferred"]
+    },
+    {
+      "id": "2br",
+      "name": "Two-Bedroom Villa",
+      "shortName": "2B",
+      "sleeps": 9,
+      "description": "Sleeps up to 9",
+      "views": ["preferred"]
+    },
+    {
+      "id": "3br",
+      "name": "Three-Bedroom Grand Villa",
+      "shortName": "3B",
+      "sleeps": 12,
+      "description": "Sleeps up to 12",
+      "views": ["preferred"]
+    }
+  ]
+}

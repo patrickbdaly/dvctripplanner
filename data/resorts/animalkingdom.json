@@ -1,0 +1,68 @@
+{
+  "id": "animalkingdom",
+  "name": "Animal Kingdom",
+  "fullName": "Disney's Animal Kingdom Villas",
+  "slug": "disneys-animal-kingdom-villas",
+  "location": "Orlando",
+  "region": "orlando",
+  "officialUrls": [
+    "https://disneyvacationclub.disney.go.com/destinations/list/florida/animal-kingdom-villas-jambo",
+    "https://disneyvacationclub.disney.go.com/destinations/list/florida/animal-kingdom-villas-kidani"
+  ],
+  "photo": {
+    "file": "disneytouristblog/animalkingdom-01.jpg",
+    "alt": "giraffe walking outside disneys animal kingdom villas dvc resort",
+    "credit": "Tom Bricker/DisneyTouristBlog.com",
+    "creditUrl": "https://www.DisneyTouristBlog.com"
+  },
+  "views": [
+    {
+      "id": "value",
+      "name": "Value Accommodation",
+      "shortName": "Value Accommodation",
+      "code": "V"
+    },
+    { "id": "standard", "name": "Resort View", "shortName": "Resort", "code": "R" },
+    { "id": "savanna", "name": "Savanna View", "shortName": "Savanna", "code": "SV" },
+    {
+      "id": "club",
+      "name": "Kilimanjaro Club Concierge",
+      "shortName": "Kilimanjaro Club",
+      "code": "C"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "studio",
+      "name": "Deluxe Studio",
+      "shortName": "ST",
+      "sleeps": 4,
+      "description": "Sleeps up to 4",
+      "views": ["value", "standard", "savanna", "club"]
+    },
+    {
+      "id": "1br",
+      "name": "One-Bedroom Villa",
+      "shortName": "1B",
+      "sleeps": 5,
+      "description": "All sleep up to 4, Most sleep up to 5",
+      "views": ["value", "standard", "savanna", "club"]
+    },
+    {
+      "id": "2br",
+      "name": "Two-Bedroom Villa",
+      "shortName": "2B",
+      "sleeps": 9,
+      "description": "All sleep up to 8, Most sleep up to 9",
+      "views": ["value", "standard", "savanna", "club"]
+    },
+    {
+      "id": "3br",
+      "name": "Three-Bedroom Grand Villa",
+      "shortName": "3B",
+      "sleeps": 12,
+      "description": "Sleeps up to 12",
+      "views": ["standard", "savanna"]
+    }
+  ]
+}

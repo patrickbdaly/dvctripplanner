@@ -1,0 +1,263 @@
+[
+  {
+    "title": "Disney's Animal Kingdom Villas",
+    "headings": ["DELUXE STUDIO", "ONE-BEDROOM", "TWO-BEDROOM", "THREE-BEDROOM"],
+    "columns": [
+      { "resort": "animalkingdom", "room": "studio", "view": "value", "code": "V" },
+      { "resort": "animalkingdom", "room": "studio", "view": "standard", "code": "R" },
+      { "resort": "animalkingdom", "room": "studio", "view": "savanna", "code": "SV" },
+      { "resort": "animalkingdom", "room": "studio", "view": "club", "code": "C" },
+      { "resort": "animalkingdom", "room": "1br", "view": "value", "code": "V" },
+      { "resort": "animalkingdom", "room": "1br", "view": "standard", "code": "R" },
+      { "resort": "animalkingdom", "room": "1br", "view": "savanna", "code": "SV" },
+      { "resort": "animalkingdom", "room": "1br", "view": "club", "code": "C" },
+      { "resort": "animalkingdom", "room": "2br", "view": "value", "code": "V" },
+      { "resort": "animalkingdom", "room": "2br", "view": "standard", "code": "R" },
+      { "resort": "animalkingdom", "room": "2br", "view": "savanna", "code": "SV" },
+      { "resort": "animalkingdom", "room": "2br", "view": "club", "code": "C" },
+      { "resort": "animalkingdom", "room": "3br", "view": "standard", "code": "R" },
+      { "resort": "animalkingdom", "room": "3br", "view": "savanna", "code": "SV" }
+    ]
+  },
+  {
+    "title": "Aulani, Disney Vacation Club Villas, Ko Olina, Hawai'i",
+    "headings": ["HOTEL ROOM", "DELUXE STUDIO", "ONE-BEDROOM", "TWO-BEDROOM", "THREE-BEDROOM"],
+    "columns": [
+      { "resort": "aulani", "room": "hotel", "view": "standard", "code": "S" },
+      { "resort": "aulani", "room": "studio", "view": "standard", "code": "S" },
+      { "resort": "aulani", "room": "studio", "view": "island", "code": "I" },
+      { "resort": "aulani", "room": "studio", "view": "poolside", "code": "P" },
+      { "resort": "aulani", "room": "studio", "view": "ocean", "code": "O" },
+      { "resort": "aulani", "room": "1br", "view": "standard", "code": "S" },
+      { "resort": "aulani", "room": "1br", "view": "island", "code": "I" },
+      { "resort": "aulani", "room": "1br", "view": "poolside", "code": "P" },
+      { "resort": "aulani", "room": "1br", "view": "ocean", "code": "O" },
+      { "resort": "aulani", "room": "2br", "view": "standard", "code": "S" },
+      { "resort": "aulani", "room": "2br", "view": "island", "code": "I" },
+      { "resort": "aulani", "room": "2br", "view": "poolside", "code": "P" },
+      { "resort": "aulani", "room": "2br", "view": "ocean", "code": "O" },
+      { "resort": "aulani", "room": "3br", "view": "standard", "code": "S" },
+      { "resort": "aulani", "room": "3br", "view": "ocean", "code": "O" }
+    ]
+  },
+  {
+    "title": "Bay Lake Tower at Disney's Contemporary Resort",
+    "headings": ["DELUXE STUDIO", "ONE-BEDROOM", "TWO-BEDROOM", "THREE-BEDROOM"],
+    "columns": [
+      { "resort": "baylake", "room": "studio", "view": "standard", "code": "R" },
+      { "resort": "baylake", "room": "studio", "view": "lake", "code": "P" },
+      { "resort": "baylake", "room": "studio", "view": "themepark", "code": "TP" },
+      { "resort": "baylake", "room": "1br", "view": "standard", "code": "R" },
+      { "resort": "baylake", "room": "1br", "view": "lake", "code": "P" },
+      { "resort": "baylake", "room": "1br", "view": "themepark", "code": "TP" },
+      { "resort": "baylake", "room": "2br", "view": "standard", "code": "R" },
+      { "resort": "baylake", "room": "2br", "view": "lake", "code": "P" },
+      { "resort": "baylake", "room": "2br", "view": "themepark", "code": "TP" },
+      { "resort": "baylake", "room": "3br", "view": "lake", "code": "P" },
+      { "resort": "baylake", "room": "3br", "view": "themepark", "code": "TP" }
+    ]
+  },
+  {
+    "title": "Disney's Beach Club Villas",
+    "headings": ["DELUXE STUDIO", "ONE-BEDROOM", "TWO-BEDROOM"],
+    "columns": [
+      { "resort": "beachclub", "room": "studio", "view": "default", "code": "" },
+      { "resort": "beachclub", "room": "1br", "view": "default", "code": "" },
+      { "resort": "beachclub", "room": "2br", "view": "default", "code": "" }
+    ]
+  },
+  {
+    "title": "Disney's BoardWalk Villas",
+    "headings": ["DELUXE STUDIO", "ONE-BEDROOM", "TWO-BEDROOM", "THREE-BEDROOM"],
+    "columns": [
+      { "resort": "boardwalk", "room": "studio", "view": "standard", "code": "R" },
+      { "resort": "boardwalk", "room": "studio", "view": "preferred", "code": "B/P" },
+      { "resort": "boardwalk", "room": "1br", "view": "standard", "code": "R" },
+      { "resort": "boardwalk", "room": "1br", "view": "preferred", "code": "B/P" },
+      { "resort": "boardwalk", "room": "2br", "view": "standard", "code": "R" },
+      { "resort": "boardwalk", "room": "2br", "view": "preferred", "code": "B/P" },
+      { "resort": "boardwalk", "room": "3br", "view": "preferred", "code": "B/P" }
+    ]
+  },
+  {
+    "title": "Boulder Ridge Villas at Disney's Wilderness Lodge",
+    "headings": ["DELUXE STUDIO", "ONE-BEDROOM", "TWO-BEDROOM"],
+    "columns": [
+      { "resort": "boulderridge", "room": "studio", "view": "default", "code": "" },
+      { "resort": "boulderridge", "room": "1br", "view": "default", "code": "" },
+      { "resort": "boulderridge", "room": "2br", "view": "default", "code": "" }
+    ]
+  },
+  {
+    "title": "The Villas at Disney's Grand Californian Hotel & Spa",
+    "headings": ["DELUXE STUDIO", "ONE-BEDROOM", "TWO-BEDROOM", "THREE-BEDROOM"],
+    "columns": [
+      { "resort": "californian", "room": "studio", "view": "default", "code": "" },
+      { "resort": "californian", "room": "1br", "view": "default", "code": "" },
+      { "resort": "californian", "room": "2br", "view": "default", "code": "" },
+      { "resort": "californian", "room": "3br", "view": "default", "code": "" }
+    ]
+  },
+  {
+    "title": "Copper Creek Villas & Cabins at Disney's Wilderness Lodge",
+    "headings": [
+      "DELUXE STUDIO",
+      "ONE-BEDROOM",
+      "TWO-BEDROOM",
+      "THREE-BEDROOM",
+      "TWO-BEDROOM",
+      "CABIN"
+    ],
+    "columns": [
+      { "resort": "copper", "room": "studio", "view": "default", "code": "" },
+      { "resort": "copper", "room": "1br", "view": "default", "code": "" },
+      { "resort": "copper", "room": "2br", "view": "default", "code": "" },
+      { "resort": "copper", "room": "3br", "view": "default", "code": "" },
+      { "resort": "copper", "room": "2brcab", "view": "default", "code": "" }
+    ]
+  },
+  {
+    "title": "The Villas at Disneyland Hotel",
+    "headings": [
+      "DUO STUDIO",
+      "DELUXE STUDIO",
+      "ONE-BEDROOM",
+      "TWO-BEDROOM",
+      "THREE-BEDROOM",
+      "DUO STUDIO",
+      "GARDEN ROOM",
+      "DELUXE STUDIO"
+    ],
+    "columns": [
+      { "resort": "disneyland", "room": "duo", "view": "standard", "code": "S" },
+      { "resort": "disneyland", "room": "duo", "view": "preferred", "code": "P" },
+      { "resort": "disneyland", "room": "studio", "view": "standard", "code": "S" },
+      { "resort": "disneyland", "room": "studio", "view": "preferred", "code": "P" },
+      { "resort": "disneyland", "room": "1br", "view": "preferred", "code": "P" },
+      { "resort": "disneyland", "room": "2br", "view": "preferred", "code": "P" },
+      { "resort": "disneyland", "room": "3br", "view": "preferred", "code": "P" },
+      { "resort": "disneyland", "room": "duo", "view": "garden" },
+      { "resort": "disneyland", "room": "studio", "view": "garden" }
+    ]
+  },
+  {
+    "title": "The Villas at Disney's Grand Floridian Resort & Spa",
+    "headings": ["RESORT STUDIO", "DELUXE STUDIO", "ONE-BEDROOM", "TWO-BEDROOM", "THREE-BEDROOM"],
+    "columns": [
+      { "resort": "floridian", "room": "resort", "view": "standard", "code": "R" },
+      { "resort": "floridian", "room": "resort", "view": "lake", "code": "P" },
+      { "resort": "floridian", "room": "resort", "view": "themepark", "code": "TP" },
+      { "resort": "floridian", "room": "studio", "view": "standard", "code": "R" },
+      { "resort": "floridian", "room": "studio", "view": "lake", "code": "P" },
+      { "resort": "floridian", "room": "1br", "view": "standard", "code": "R" },
+      { "resort": "floridian", "room": "1br", "view": "lake", "code": "P" },
+      { "resort": "floridian", "room": "2br", "view": "standard", "code": "R" },
+      { "resort": "floridian", "room": "2br", "view": "lake", "code": "P" },
+      { "resort": "floridian", "room": "3br", "view": "lake", "code": "P" }
+    ]
+  },
+  {
+    "title": "The Cabins at Disney's Fort Wilderness Resort",
+    "headings": ["CABIN"],
+    "columns": [{ "resort": "fortwilderness", "room": "cabin", "view": "default", "code": "" }]
+  },
+  {
+    "title": "Disney's Hilton Head Island Resort",
+    "headings": ["DELUXE STUDIO", "ONE-BEDROOM", "TWO-BEDROOM", "THREE-BEDROOM"],
+    "columns": [
+      { "resort": "hiltonhead", "room": "studio", "view": "default", "code": "" },
+      { "resort": "hiltonhead", "room": "1br", "view": "default", "code": "" },
+      { "resort": "hiltonhead", "room": "2br", "view": "default", "code": "" },
+      { "resort": "hiltonhead", "room": "3br", "view": "default", "code": "" }
+    ]
+  },
+  {
+    "title": "Disney's Old Key West Resort",
+    "headings": ["DELUXE STUDIO", "ONE-BEDROOM", "TWO-BEDROOM", "THREE-BEDROOM"],
+    "columns": [
+      { "resort": "oldkeywest", "room": "studio", "view": "default", "code": "" },
+      { "resort": "oldkeywest", "room": "1br", "view": "default", "code": "" },
+      { "resort": "oldkeywest", "room": "2br", "view": "default", "code": "" },
+      { "resort": "oldkeywest", "room": "3br", "view": "default", "code": "" }
+    ]
+  },
+  {
+    "title": "Disney's Polynesian Villas & Bungalows",
+    "headings": [
+      "DELUXE STUDIO",
+      "TWO-BEDROOM",
+      "DUO STUDIO",
+      "DELUXE STUDIO",
+      "ONE-BEDROOM VILLA",
+      "TWO-BEDROOM VILLA",
+      "TWO-BEDROOM"
+    ],
+    "columns": [
+      { "resort": "polynesian", "room": "studio", "view": "standard", "code": "R" },
+      { "resort": "polynesian", "room": "studio", "view": "lake", "code": "P" },
+      { "resort": "polynesian", "room": "2br", "view": "lake", "code": "P" },
+      { "resort": "polyislandtower", "room": "duo", "view": "standard", "code": "R" },
+      { "resort": "polyislandtower", "room": "duo", "view": "lake", "code": "P" },
+      { "resort": "polyislandtower", "room": "duo", "view": "premium", "code": "PM" },
+      { "resort": "polyislandtower", "room": "studio", "view": "standard", "code": "R" },
+      { "resort": "polyislandtower", "room": "studio", "view": "lake", "code": "P" },
+      { "resort": "polyislandtower", "room": "studio", "view": "themepark", "code": "TP" },
+      { "resort": "polyislandtower", "room": "1br", "view": "standard", "code": "R" },
+      { "resort": "polyislandtower", "room": "1br", "view": "lake", "code": "P" },
+      { "resort": "polyislandtower", "room": "1br", "view": "themepark", "code": "TP" },
+      { "resort": "polyislandtower", "room": "2br", "view": "standard", "code": "R" },
+      { "resort": "polyislandtower", "room": "2br", "view": "lake", "code": "P" },
+      { "resort": "polyislandtower", "room": "2br", "view": "themepark", "code": "TP" },
+      { "resort": "polyislandtower", "room": "2brv", "view": "lake", "code": "P" },
+      { "resort": "polyislandtower", "room": "2brv", "view": "themepark", "code": "TP" }
+    ]
+  },
+  {
+    "title": "Disney's Riviera Resort",
+    "headings": ["TOWER STUDIO", "DELUXE STUDIO", "ONE-BEDROOM", "TWO-BEDROOM", "THREE-BEDROOM"],
+    "columns": [
+      { "resort": "riviera", "room": "tower", "view": "standard", "code": "R" },
+      { "resort": "riviera", "room": "studio", "view": "standard", "code": "R" },
+      { "resort": "riviera", "room": "studio", "view": "preferred", "code": "P" },
+      { "resort": "riviera", "room": "1br", "view": "standard", "code": "R" },
+      { "resort": "riviera", "room": "1br", "view": "preferred", "code": "P" },
+      { "resort": "riviera", "room": "2br", "view": "standard", "code": "R" },
+      { "resort": "riviera", "room": "2br", "view": "preferred", "code": "P" },
+      { "resort": "riviera", "room": "3br", "view": "standard", "code": "R" }
+    ]
+  },
+  {
+    "title": "Disney's Saratoga Springs Resort & Spa",
+    "headings": ["DELUXE STUDIO", "ONE-BEDROOM", "TWO-BEDROOM", "THREE-BEDROOM", "THREE-BEDROOM"],
+    "columns": [
+      { "resort": "saratoga", "room": "studio", "view": "standard", "code": "S" },
+      { "resort": "saratoga", "room": "studio", "view": "preferred", "code": "P" },
+      { "resort": "saratoga", "room": "1br", "view": "standard", "code": "S" },
+      { "resort": "saratoga", "room": "1br", "view": "preferred", "code": "P" },
+      { "resort": "saratoga", "room": "2br", "view": "standard", "code": "S" },
+      { "resort": "saratoga", "room": "2br", "view": "preferred", "code": "P" },
+      { "resort": "saratoga", "room": "3br", "view": "standard", "code": "S" },
+      { "resort": "saratoga", "room": "3br", "view": "preferred", "code": "P" },
+      { "resort": "saratoga", "room": "3brtree", "view": "preferred", "code": "P" }
+    ]
+  },
+  {
+    "title": "Disney's Vero Beach Resort",
+    "headings": [
+      "DELUXE INN ROOM",
+      "DELUXE STUDIO",
+      "DELUXE INN ROOM",
+      "ONE-BEDROOM",
+      "TWO-BEDROOM",
+      "THREE-BEDROOM"
+    ],
+    "columns": [
+      { "resort": "vero", "room": "deluxeinn", "view": "standard", "code": "S" },
+      { "resort": "vero", "room": "studio", "view": "standard", "code": "S" },
+      { "resort": "vero", "room": "deluxeinn", "view": "ocean", "code": "O" },
+      { "resort": "vero", "room": "1br", "view": "standard", "code": "S" },
+      { "resort": "vero", "room": "2br", "view": "standard", "code": "S" },
+      { "resort": "vero", "room": "3br", "view": "standard", "code": "S" }
+    ]
+  }
+]

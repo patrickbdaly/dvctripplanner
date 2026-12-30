@@ -1,0 +1,11 @@
+node_modules/
+build/
+.react-router/
+coverage/
+*.tsbuildinfo
+.DS_Store
+.env*
+
+# Resort photos belong to their owners. They are added when the site is deployed, never committed
+public/photos/
+test-results/

@@ -1,0 +1,85 @@
+{
+  "resort": "hiltonhead",
+  "year": 2027,
+  "source": "https://cdn1.parksmedia.wdprapps.disney.com/vision-dam/digital/parks-platform/parks-standard-assets/disney-vacation-club/points/2027_HH.pdf",
+  "periods": [
+    {
+      "dates": [
+        { "start": "2027-01-01", "end": "2027-01-31" },
+        { "start": "2027-12-01", "end": "2027-12-17" }
+      ],
+      "rooms": {
+        "studio": {
+          "default": { "sunThu": 6, "friSat": 12, "weekly": 54 }
+        },
+        "1br": {
+          "default": { "sunThu": 14, "friSat": 19, "weekly": 108 }
+        },
+        "2br": {
+          "default": { "sunThu": 20, "friSat": 23, "weekly": 146 }
+        },
+        "3br": {
+          "default": { "sunThu": 27, "friSat": 39, "weekly": 213 }
+        }
+      }
+    },
+    {
+      "dates": [
+        { "start": "2027-02-01", "end": "2027-03-31" },
+        { "start": "2027-11-01", "end": "2027-11-30" },
+        { "start": "2027-12-18", "end": "2027-12-31" }
+      ],
+      "rooms": {
+        "studio": {
+          "default": { "sunThu": 10, "friSat": 15, "weekly": 80 }
+        },
+        "1br": {
+          "default": { "sunThu": 20, "friSat": 29, "weekly": 158 }
+        },
+        "2br": {
+          "default": { "sunThu": 24, "friSat": 36, "weekly": 192 }
+        },
+        "3br": {
+          "default": { "sunThu": 47, "friSat": 60, "weekly": 355 }
+        }
+      }
+    },
+    {
+      "dates": [
+        { "start": "2027-04-01", "end": "2027-06-10" },
+        { "start": "2027-08-28", "end": "2027-10-31" }
+      ],
+      "rooms": {
+        "studio": {
+          "default": { "sunThu": 14, "friSat": 23, "weekly": 116 }
+        },
+        "1br": {
+          "default": { "sunThu": 27, "friSat": 44, "weekly": 223 }
+        },
+        "2br": {
+          "default": { "sunThu": 33, "friSat": 56, "weekly": 277 }
+        },
+        "3br": {
+          "default": { "sunThu": 59, "friSat": 95, "weekly": 485 }
+        }
+      }
+    },
+    {
+      "dates": [{ "start": "2027-06-11", "end": "2027-08-27" }],
+      "rooms": {
+        "studio": {
+          "default": { "sunThu": 15, "friSat": 27, "weekly": 129 }
+        },
+        "1br": {
+          "default": { "sunThu": 31, "friSat": 52, "weekly": 259 }
+        },
+        "2br": {
+          "default": { "sunThu": 41, "friSat": 66, "weekly": 337 }
+        },
+        "3br": {
+          "default": { "sunThu": 71, "friSat": 111, "weekly": 577 }
+        }
+      }
+    }
+  ]
+}

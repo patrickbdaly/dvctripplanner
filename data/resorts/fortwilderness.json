@@ -1,0 +1,22 @@
+{
+  "id": "fortwilderness",
+  "name": "Fort Wilderness",
+  "fullName": "The Cabins at Disney's Fort Wilderness Resort",
+  "slug": "the-cabins-at-disneys-fort-wilderness-resort",
+  "location": "Orlando",
+  "region": "orlando",
+  "officialUrls": [
+    "https://disneyvacationclub.disney.go.com/destinations/list/florida/dvc-cabins-at-fort-wilderness"
+  ],
+  "views": [{ "id": "default", "name": "", "shortName": "", "code": "" }],
+  "rooms": [
+    {
+      "id": "cabin",
+      "name": "Cabin",
+      "shortName": "Cabin",
+      "sleeps": 6,
+      "description": "Sleeps up to 6",
+      "views": ["default"]
+    }
+  ]
+}

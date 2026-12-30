@@ -1,0 +1,146 @@
+{
+  "resort": "aulani",
+  "year": 2027,
+  "source": "https://cdn1.parksmedia.wdprapps.disney.com/vision-dam/digital/parks-platform/parks-standard-assets/disney-vacation-club/points/2027_AULV.pdf",
+  "periods": [
+    {
+      "dates": [
+        { "start": "2027-01-03", "end": "2027-02-27" },
+        { "start": "2027-09-05", "end": "2027-10-09" },
+        { "start": "2027-11-10", "end": "2027-11-22" },
+        { "start": "2027-11-28", "end": "2027-12-23" }
+      ],
+      "rooms": {
+        "hotel": {
+          "standard": { "sunThu": 16, "friSat": 16, "weekly": 112 }
+        },
+        "studio": {
+          "standard": { "sunThu": 17, "friSat": 17, "weekly": 119 },
+          "island": { "sunThu": 19, "friSat": 19, "weekly": 133 },
+          "poolside": { "sunThu": 23, "friSat": 23, "weekly": 161 },
+          "ocean": { "sunThu": 25, "friSat": 25, "weekly": 175 }
+        },
+        "1br": {
+          "standard": { "sunThu": 34, "friSat": 34, "weekly": 238 },
+          "island": { "sunThu": 35, "friSat": 35, "weekly": 245 },
+          "poolside": { "sunThu": 44, "friSat": 44, "weekly": 308 },
+          "ocean": { "sunThu": 46, "friSat": 46, "weekly": 322 }
+        },
+        "2br": {
+          "standard": { "sunThu": 47, "friSat": 47, "weekly": 329 },
+          "island": { "sunThu": 49, "friSat": 49, "weekly": 343 },
+          "poolside": { "sunThu": 59, "friSat": 59, "weekly": 413 },
+          "ocean": { "sunThu": 62, "friSat": 62, "weekly": 434 }
+        },
+        "3br": {
+          "standard": { "sunThu": 95, "friSat": 95, "weekly": 665 },
+          "ocean": { "sunThu": 122, "friSat": 122, "weekly": 854 }
+        }
+      }
+    },
+    {
+      "dates": [
+        { "start": "2027-04-04", "end": "2027-04-28" },
+        { "start": "2027-05-06", "end": "2027-06-27" },
+        { "start": "2027-10-10", "end": "2027-11-09" }
+      ],
+      "rooms": {
+        "hotel": {
+          "standard": { "sunThu": 17, "friSat": 17, "weekly": 119 }
+        },
+        "studio": {
+          "standard": { "sunThu": 19, "friSat": 19, "weekly": 133 },
+          "island": { "sunThu": 21, "friSat": 21, "weekly": 147 },
+          "poolside": { "sunThu": 24, "friSat": 24, "weekly": 168 },
+          "ocean": { "sunThu": 26, "friSat": 26, "weekly": 182 }
+        },
+        "1br": {
+          "standard": { "sunThu": 37, "friSat": 37, "weekly": 259 },
+          "island": { "sunThu": 44, "friSat": 44, "weekly": 308 },
+          "poolside": { "sunThu": 46, "friSat": 46, "weekly": 322 },
+          "ocean": { "sunThu": 50, "friSat": 50, "weekly": 350 }
+        },
+        "2br": {
+          "standard": { "sunThu": 51, "friSat": 51, "weekly": 357 },
+          "island": { "sunThu": 59, "friSat": 59, "weekly": 413 },
+          "poolside": { "sunThu": 62, "friSat": 62, "weekly": 434 },
+          "ocean": { "sunThu": 69, "friSat": 69, "weekly": 483 }
+        },
+        "3br": {
+          "standard": { "sunThu": 103, "friSat": 103, "weekly": 721 },
+          "ocean": { "sunThu": 134, "friSat": 134, "weekly": 938 }
+        }
+      }
+    },
+    {
+      "dates": [
+        { "start": "2027-02-28", "end": "2027-03-18" },
+        { "start": "2027-04-29", "end": "2027-05-05" },
+        { "start": "2027-08-09", "end": "2027-09-04" }
+      ],
+      "rooms": {
+        "hotel": {
+          "standard": { "sunThu": 18, "friSat": 18, "weekly": 126 }
+        },
+        "studio": {
+          "standard": { "sunThu": 22, "friSat": 22, "weekly": 154 },
+          "island": { "sunThu": 25, "friSat": 25, "weekly": 175 },
+          "poolside": { "sunThu": 26, "friSat": 26, "weekly": 182 },
+          "ocean": { "sunThu": 29, "friSat": 29, "weekly": 203 }
+        },
+        "1br": {
+          "standard": { "sunThu": 44, "friSat": 44, "weekly": 308 },
+          "island": { "sunThu": 46, "friSat": 46, "weekly": 322 },
+          "poolside": { "sunThu": 50, "friSat": 50, "weekly": 350 },
+          "ocean": { "sunThu": 58, "friSat": 58, "weekly": 406 }
+        },
+        "2br": {
+          "standard": { "sunThu": 60, "friSat": 60, "weekly": 420 },
+          "island": { "sunThu": 62, "friSat": 62, "weekly": 434 },
+          "poolside": { "sunThu": 70, "friSat": 70, "weekly": 490 },
+          "ocean": { "sunThu": 79, "friSat": 79, "weekly": 553 }
+        },
+        "3br": {
+          "standard": { "sunThu": 121, "friSat": 121, "weekly": 847 },
+          "ocean": { "sunThu": 157, "friSat": 157, "weekly": 1099 }
+        }
+      }
+    },
+    {
+      "dates": [
+        { "start": "2027-01-01", "end": "2027-01-02" },
+        { "start": "2027-03-19", "end": "2027-04-03" },
+        { "start": "2027-06-28", "end": "2027-08-08" },
+        { "start": "2027-11-23", "end": "2027-11-27" },
+        { "start": "2027-12-24", "end": "2027-12-31" }
+      ],
+      "rooms": {
+        "hotel": {
+          "standard": { "sunThu": 21, "friSat": 21, "weekly": 147 }
+        },
+        "studio": {
+          "standard": { "sunThu": 24, "friSat": 24, "weekly": 168 },
+          "island": { "sunThu": 27, "friSat": 27, "weekly": 189 },
+          "poolside": { "sunThu": 29, "friSat": 29, "weekly": 203 },
+          "ocean": { "sunThu": 31, "friSat": 31, "weekly": 217 }
+        },
+        "1br": {
+          "standard": { "sunThu": 46, "friSat": 46, "weekly": 322 },
+          "island": { "sunThu": 50, "friSat": 50, "weekly": 350 },
+          "poolside": { "sunThu": 58, "friSat": 58, "weekly": 406 },
+          "ocean": { "sunThu": 62, "friSat": 62, "weekly": 434 }
+        },
+        "2br": {
+          "standard": { "sunThu": 64, "friSat": 64, "weekly": 448 },
+          "island": { "sunThu": 71, "friSat": 71, "weekly": 497 },
+          "poolside": { "sunThu": 79, "friSat": 79, "weekly": 553 },
+          "ocean": { "sunThu": 84, "friSat": 84, "weekly": 588 }
+        },
+        "3br": {
+          "standard": { "sunThu": 140, "friSat": 140, "weekly": 980 },
+          "ocean": { "sunThu": 184, "friSat": 184, "weekly": 1288 }
+        }
+      }
+    }
+  ]
+}

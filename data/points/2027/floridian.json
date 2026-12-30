@@ -1,0 +1,201 @@
+{
+  "resort": "floridian",
+  "year": 2027,
+  "source": "https://cdn1.parksmedia.wdprapps.disney.com/vision-dam/digital/parks-platform/parks-standard-assets/disney-vacation-club/points/2027_VGF.pdf",
+  "periods": [
+    {
+      "dates": [{ "start": "2027-09-01", "end": "2027-09-30" }],
+      "rooms": {
+        "resort": {
+          "standard": { "sunThu": 16, "friSat": 20, "weekly": 120 },
+          "lake": { "sunThu": 19, "friSat": 24, "weekly": 143 },
+          "themepark": { "sunThu": 24, "friSat": 27, "weekly": 174 }
+        },
+        "studio": {
+          "standard": { "sunThu": 16, "friSat": 20, "weekly": 120 },
+          "lake": { "sunThu": 19, "friSat": 24, "weekly": 143 }
+        },
+        "1br": {
+          "standard": { "sunThu": 31, "friSat": 41, "weekly": 237 },
+          "lake": { "sunThu": 39, "friSat": 48, "weekly": 291 }
+        },
+        "2br": {
+          "standard": { "sunThu": 44, "friSat": 55, "weekly": 330 },
+          "lake": { "sunThu": 54, "friSat": 65, "weekly": 400 }
+        },
+        "3br": {
+          "lake": { "sunThu": 111, "friSat": 131, "weekly": 817 }
+        }
+      }
+    },
+    {
+      "dates": [
+        { "start": "2027-01-01", "end": "2027-01-31" },
+        { "start": "2027-05-01", "end": "2027-05-14" }
+      ],
+      "rooms": {
+        "resort": {
+          "standard": { "sunThu": 17, "friSat": 20, "weekly": 125 },
+          "lake": { "sunThu": 21, "friSat": 24, "weekly": 153 },
+          "themepark": { "sunThu": 25, "friSat": 29, "weekly": 183 }
+        },
+        "studio": {
+          "standard": { "sunThu": 17, "friSat": 20, "weekly": 125 },
+          "lake": { "sunThu": 21, "friSat": 24, "weekly": 153 }
+        },
+        "1br": {
+          "standard": { "sunThu": 36, "friSat": 44, "weekly": 268 },
+          "lake": { "sunThu": 43, "friSat": 51, "weekly": 317 }
+        },
+        "2br": {
+          "standard": { "sunThu": 49, "friSat": 58, "weekly": 361 },
+          "lake": { "sunThu": 59, "friSat": 68, "weekly": 431 }
+        },
+        "3br": {
+          "lake": { "sunThu": 118, "friSat": 138, "weekly": 866 }
+        }
+      }
+    },
+    {
+      "dates": [
+        { "start": "2027-05-15", "end": "2027-06-10" },
+        { "start": "2027-12-01", "end": "2027-12-23" }
+      ],
+      "rooms": {
+        "resort": {
+          "standard": { "sunThu": 18, "friSat": 21, "weekly": 132 },
+          "lake": { "sunThu": 21, "friSat": 26, "weekly": 157 },
+          "themepark": { "sunThu": 26, "friSat": 31, "weekly": 192 }
+        },
+        "studio": {
+          "standard": { "sunThu": 18, "friSat": 21, "weekly": 132 },
+          "lake": { "sunThu": 21, "friSat": 26, "weekly": 157 }
+        },
+        "1br": {
+          "standard": { "sunThu": 38, "friSat": 46, "weekly": 282 },
+          "lake": { "sunThu": 46, "friSat": 55, "weekly": 340 }
+        },
+        "2br": {
+          "standard": { "sunThu": 53, "friSat": 61, "weekly": 387 },
+          "lake": { "sunThu": 62, "friSat": 74, "weekly": 458 }
+        },
+        "3br": {
+          "lake": { "sunThu": 126, "friSat": 148, "weekly": 926 }
+        }
+      }
+    },
+    {
+      "dates": [
+        { "start": "2027-02-01", "end": "2027-02-15" },
+        { "start": "2027-06-11", "end": "2027-08-31" }
+      ],
+      "rooms": {
+        "resort": {
+          "standard": { "sunThu": 18, "friSat": 21, "weekly": 132 },
+          "lake": { "sunThu": 22, "friSat": 27, "weekly": 164 },
+          "themepark": { "sunThu": 28, "friSat": 32, "weekly": 204 }
+        },
+        "studio": {
+          "standard": { "sunThu": 18, "friSat": 21, "weekly": 132 },
+          "lake": { "sunThu": 22, "friSat": 27, "weekly": 164 }
+        },
+        "1br": {
+          "standard": { "sunThu": 41, "friSat": 48, "weekly": 301 },
+          "lake": { "sunThu": 49, "friSat": 57, "weekly": 359 }
+        },
+        "2br": {
+          "standard": { "sunThu": 56, "friSat": 65, "weekly": 410 },
+          "lake": { "sunThu": 66, "friSat": 78, "weekly": 486 }
+        },
+        "3br": {
+          "lake": { "sunThu": 131, "friSat": 155, "weekly": 965 }
+        }
+      }
+    },
+    {
+      "dates": [
+        { "start": "2027-10-01", "end": "2027-11-23" },
+        { "start": "2027-11-27", "end": "2027-11-30" }
+      ],
+      "rooms": {
+        "resort": {
+          "standard": { "sunThu": 22, "friSat": 24, "weekly": 158 },
+          "lake": { "sunThu": 26, "friSat": 29, "weekly": 188 },
+          "themepark": { "sunThu": 32, "friSat": 36, "weekly": 232 }
+        },
+        "studio": {
+          "standard": { "sunThu": 22, "friSat": 24, "weekly": 158 },
+          "lake": { "sunThu": 26, "friSat": 29, "weekly": 188 }
+        },
+        "1br": {
+          "standard": { "sunThu": 43, "friSat": 51, "weekly": 317 },
+          "lake": { "sunThu": 53, "friSat": 61, "weekly": 387 }
+        },
+        "2br": {
+          "standard": { "sunThu": 61, "friSat": 69, "weekly": 443 },
+          "lake": { "sunThu": 73, "friSat": 82, "weekly": 529 }
+        },
+        "3br": {
+          "lake": { "sunThu": 143, "friSat": 169, "weekly": 1053 }
+        }
+      }
+    },
+    {
+      "dates": [
+        { "start": "2027-02-16", "end": "2027-03-20" },
+        { "start": "2027-03-29", "end": "2027-04-30" },
+        { "start": "2027-11-24", "end": "2027-11-26" }
+      ],
+      "rooms": {
+        "resort": {
+          "standard": { "sunThu": 24, "friSat": 26, "weekly": 172 },
+          "lake": { "sunThu": 27, "friSat": 32, "weekly": 199 },
+          "themepark": { "sunThu": 34, "friSat": 41, "weekly": 252 }
+        },
+        "studio": {
+          "standard": { "sunThu": 24, "friSat": 26, "weekly": 172 },
+          "lake": { "sunThu": 27, "friSat": 32, "weekly": 199 }
+        },
+        "1br": {
+          "standard": { "sunThu": 46, "friSat": 55, "weekly": 340 },
+          "lake": { "sunThu": 55, "friSat": 66, "weekly": 407 }
+        },
+        "2br": {
+          "standard": { "sunThu": 65, "friSat": 75, "weekly": 475 },
+          "lake": { "sunThu": 75, "friSat": 88, "weekly": 551 }
+        },
+        "3br": {
+          "lake": { "sunThu": 161, "friSat": 187, "weekly": 1179 }
+        }
+      }
+    },
+    {
+      "dates": [
+        { "start": "2027-03-21", "end": "2027-03-28" },
+        { "start": "2027-12-24", "end": "2027-12-31" }
+      ],
+      "rooms": {
+        "resort": {
+          "standard": { "sunThu": 32, "friSat": 37, "weekly": 234 },
+          "lake": { "sunThu": 38, "friSat": 44, "weekly": 278 },
+          "themepark": { "sunThu": 47, "friSat": 54, "weekly": 343 }
+        },
+        "studio": {
+          "standard": { "sunThu": 32, "friSat": 37, "weekly": 234 },
+          "lake": { "sunThu": 38, "friSat": 44, "weekly": 278 }
+        },
+        "1br": {
+          "standard": { "sunThu": 64, "friSat": 75, "weekly": 470 },
+          "lake": { "sunThu": 76, "friSat": 89, "weekly": 558 }
+        },
+        "2br": {
+          "standard": { "sunThu": 87, "friSat": 103, "weekly": 641 },
+          "lake": { "sunThu": 103, "friSat": 122, "weekly": 759 }
+        },
+        "3br": {
+          "lake": { "sunThu": 197, "friSat": 227, "weekly": 1439 }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "resort": "baylake",
+  "year": 2028,
+  "source": "https://documents.disneyvacationclub.com/vision-dam/digital/parks-platform/parks-global-assets/disney-vacation-club/guest-services/2028-BLT.pdf",
+  "periods": [
+    {
+      "dates": [{ "start": "2028-09-01", "end": "2028-09-30" }],
+      "rooms": {
+        "studio": {
+          "standard": { "sunThu": 13, "friSat": 16, "weekly": 97 },
+          "lake": { "sunThu": 16, "friSat": 19, "weekly": 118 },
+          "themepark": { "sunThu": 18, "friSat": 23, "weekly": 136 }
+        },
+        "1br": {
+          "standard": { "sunThu": 24, "friSat": 32, "weekly": 184 },
+          "lake": { "sunThu": 29, "friSat": 36, "weekly": 217 },
+          "themepark": { "sunThu": 35, "friSat": 44, "weekly": 263 }
+        },
+        "2br": {
+          "standard": { "sunThu": 35, "friSat": 42, "weekly": 259 },
+          "lake": { "sunThu": 38, "friSat": 47, "weekly": 284 },
+          "themepark": { "sunThu": 48, "friSat": 59, "weekly": 358 }
+        },
+        "3br": {
+          "lake": { "sunThu": 82, "friSat": 98, "weekly": 606 },
+          "themepark": { "sunThu": 101, "friSat": 120, "weekly": 745 }
+        }
+      }
+    },
+    {
+      "dates": [
+        { "start": "2028-01-01", "end": "2028-01-31" },
+        { "start": "2028-05-01", "end": "2028-05-14" }
+      ],
+      "rooms": {
+        "studio": {
+          "standard": { "sunThu": 15, "friSat": 17, "weekly": 109 },
+          "lake": { "sunThu": 18, "friSat": 19, "weekly": 128 },
+          "themepark": { "sunThu": 20, "friSat": 23, "weekly": 146 }
+        },
+        "1br": {
+          "standard": { "sunThu": 28, "friSat": 35, "weekly": 210 },
+          "lake": { "sunThu": 33, "friSat": 38, "weekly": 241 },
+          "themepark": { "sunThu": 39, "friSat": 46, "weekly": 287 }
+        },
+        "2br": {
+          "standard": { "sunThu": 40, "friSat": 45, "weekly": 290 },
+          "lake": { "sunThu": 43, "friSat": 50, "weekly": 315 },
+          "themepark": { "sunThu": 54, "friSat": 61, "weekly": 392 }
+        },
+        "3br": {
+          "lake": { "sunThu": 88, "friSat": 104, "weekly": 648 },
+          "themepark": { "sunThu": 106, "friSat": 125, "weekly": 780 }
+        }
+      }
+    },
+    {
+      "dates": [
+        { "start": "2028-05-15", "end": "2028-06-10" },
+        { "start": "2028-08-09", "end": "2028-08-31" }
+      ],
+      "rooms": {
+        "studio": {
+          "standard": { "sunThu": 16, "friSat": 18, "weekly": 116 },
+          "lake": { "sunThu": 19, "friSat": 20, "weekly": 135 },
+          "themepark": { "sunThu": 21, "friSat": 25, "weekly": 155 }
+        },
+        "1br": {
+          "standard": { "sunThu": 30, "friSat": 38, "weekly": 226 },
+          "lake": { "sunThu": 35, "friSat": 41, "weekly": 257 },
+          "themepark": { "sunThu": 41, "friSat": 50, "weekly": 305 }
+        },
+        "2br": {
+          "standard": { "sunThu": 42, "friSat": 48, "weekly": 306 },
+          "lake": { "sunThu": 46, "friSat": 54, "weekly": 338 },
+          "themepark": { "sunThu": 57, "friSat": 66, "weekly": 417 }
+        },
+        "3br": {
+          "lake": { "sunThu": 96, "friSat": 112, "weekly": 704 },
+          "themepark": { "sunThu": 113, "friSat": 135, "weekly": 835 }
+        }
+      }
+    },
+    {
+      "dates": [
+        { "start": "2028-02-01", "end": "2028-02-15" },
+        { "start": "2028-06-11", "end": "2028-08-08" },
+        { "start": "2028-12-01", "end": "2028-12-23" }
+      ],
+      "rooms": {
+        "studio": {
+          "standard": { "sunThu": 17, "friSat": 19, "weekly": 123 },
+          "lake": { "sunThu": 19, "friSat": 21, "weekly": 137 },
+          "themepark": { "sunThu": 23, "friSat": 26, "weekly": 167 }
+        },
+        "1br": {
+          "standard": { "sunThu": 31, "friSat": 39, "weekly": 233 },
+          "lake": { "sunThu": 36, "friSat": 44, "weekly": 268 },
+          "themepark": { "sunThu": 45, "friSat": 53, "weekly": 331 }
+        },
+        "2br": {
+          "standard": { "sunThu": 43, "friSat": 49, "weekly": 313 },
+          "lake": { "sunThu": 47, "friSat": 58, "weekly": 351 },
+          "themepark": { "sunThu": 58, "friSat": 67, "weekly": 424 }
+        },
+        "3br": {
+          "lake": { "sunThu": 100, "friSat": 115, "weekly": 730 },
+          "themepark": { "sunThu": 119, "friSat": 140, "weekly": 875 }
+        }
+      }
+    },
+    {
+      "dates": [
+        { "start": "2028-10-01", "end": "2028-11-21" },
+        { "start": "2028-11-25", "end": "2028-11-30" }
+      ],
+      "rooms": {
+        "studio": {
+          "standard": { "sunThu": 18, "friSat": 21, "weekly": 132 },
+          "lake": { "sunThu": 20, "friSat": 23, "weekly": 146 },
+          "themepark": { "sunThu": 24, "friSat": 27, "weekly": 174 }
+        },
+        "1br": {
+          "standard": { "sunThu": 33, "friSat": 41, "weekly": 247 },
+          "lake": { "sunThu": 38, "friSat": 47, "weekly": 284 },
+          "themepark": { "sunThu": 47, "friSat": 56, "weekly": 347 }
+        },
+        "2br": {
+          "standard": { "sunThu": 45, "friSat": 53, "weekly": 331 },
+          "lake": { "sunThu": 50, "friSat": 61, "weekly": 372 },
+          "themepark": { "sunThu": 60, "friSat": 72, "weekly": 444 }
+        },
+        "3br": {
+          "lake": { "sunThu": 108, "friSat": 126, "weekly": 792 },
+          "themepark": { "sunThu": 131, "friSat": 153, "weekly": 961 }
+        }
+      }
+    },
+    {
+      "dates": [
+        { "start": "2028-02-16", "end": "2028-04-08" },
+        { "start": "2028-04-17", "end": "2028-04-30" },
+        { "start": "2028-11-22", "end": "2028-11-24" }
+      ],
+      "rooms": {
+        "studio": {
+          "standard": { "sunThu": 19, "friSat": 22, "weekly": 139 },
+          "lake": { "sunThu": 21, "friSat": 24, "weekly": 153 },
+          "themepark": { "sunThu": 26, "friSat": 29, "weekly": 188 }
+        },
+        "1br": {
+          "standard": { "sunThu": 36, "friSat": 44, "weekly": 268 },
+          "lake": { "sunThu": 42, "friSat": 48, "weekly": 306 },
+          "themepark": { "sunThu": 49, "friSat": 59, "weekly": 363 }
+        },
+        "2br": {
+          "standard": { "sunThu": 50, "friSat": 57, "weekly": 364 },
+          "lake": { "sunThu": 54, "friSat": 62, "weekly": 394 },
+          "themepark": { "sunThu": 65, "friSat": 76, "weekly": 477 }
+        },
+        "3br": {
+          "lake": { "sunThu": 120, "friSat": 140, "weekly": 880 },
+          "themepark": { "sunThu": 143, "friSat": 168, "weekly": 1051 }
+        }
+      }
+    },
+    {
+      "dates": [
+        { "start": "2028-04-09", "end": "2028-04-16" },
+        { "start": "2028-12-24", "end": "2028-12-31" }
+      ],
+      "rooms": {
+        "studio": {
+          "standard": { "sunThu": 26, "friSat": 29, "weekly": 188 },
+          "lake": { "sunThu": 28, "friSat": 32, "weekly": 204 },
+          "themepark": { "sunThu": 34, "friSat": 38, "weekly": 246 }
+        },
+        "1br": {
+          "standard": { "sunThu": 48, "friSat": 56, "weekly": 352 },
+          "lake": { "sunThu": 53, "friSat": 62, "weekly": 389 },
+          "themepark": { "sunThu": 64, "friSat": 75, "weekly": 470 }
+        },
+        "2br": {
+          "standard": { "sunThu": 66, "friSat": 77, "weekly": 484 },
+          "lake": { "sunThu": 72, "friSat": 84, "weekly": 528 },
+          "themepark": { "sunThu": 88, "friSat": 98, "weekly": 636 }
+        },
+        "3br": {
+          "lake": { "sunThu": 146, "friSat": 171, "weekly": 1072 },
+          "themepark": { "sunThu": 176, "friSat": 207, "weekly": 1294 }
+        }
+      }
+    }
+  ]
+}

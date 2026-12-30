@@ -1,0 +1,24 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`resort ids and page addresses stay the same 1`] = `
+{
+  "animalkingdom": "disneys-animal-kingdom-villas",
+  "aulani": "aulani-disney-vacation-club-villas-ko-olina-hawaii",
+  "baylake": "bay-lake-tower-at-disneys-contemporary-resort",
+  "beachclub": "disneys-beach-club-villas",
+  "boardwalk": "disneys-boardwalk-villas",
+  "boulderridge": "boulder-ridge-villas-at-disneys-wilderness-lodge",
+  "californian": "the-villas-at-disneys-grand-californian-hotel-and-spa",
+  "copper": "copper-creek-villas-and-cabins-at-disneys-wilderness-lodge",
+  "disneyland": "the-villas-at-disneyland-hotel",
+  "floridian": "the-villas-at-disneys-grand-floridian-resort-and-spa",
+  "fortwilderness": "the-cabins-at-disneys-fort-wilderness-resort",
+  "hiltonhead": "disneys-hilton-head-island-resort",
+  "oldkeywest": "disneys-old-key-west-resort",
+  "polyislandtower": "disneys-polynesian-villas-and-bungalows-island-tower",
+  "polynesian": "disneys-polynesian-villas-and-bungalows",
+  "riviera": "disneys-riviera-resort",
+  "saratoga": "disneys-saratoga-springs-resort-and-spa",
+  "vero": "disneys-vero-beach-resort",
+}
+`;

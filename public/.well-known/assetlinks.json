@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.dvctripplanner.www",
+      "sha256_cert_fingerprints": [
+        "21:9E:B4:71:30:93:BF:EE:5F:85:50:F1:E7:94:DE:FA:24:07:2D:21:AA:C0:06:8C:0D:A0:A9:93:3D:55:F8:16"
+      ]
+    }
+  }
+]

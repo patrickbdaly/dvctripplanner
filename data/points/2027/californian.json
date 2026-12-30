@@ -1,0 +1,90 @@
+{
+  "resort": "californian",
+  "year": 2027,
+  "source": "https://cdn1.parksmedia.wdprapps.disney.com/vision-dam/digital/parks-platform/parks-standard-assets/disney-vacation-club/points/2027_GCAL-VGC.pdf",
+  "periods": [
+    {
+      "dates": [
+        { "start": "2027-01-03", "end": "2027-02-27" },
+        { "start": "2027-09-05", "end": "2027-09-30" }
+      ],
+      "rooms": {
+        "studio": {
+          "default": { "sunThu": 17, "friSat": 22, "weekly": 129 }
+        },
+        "1br": {
+          "default": { "sunThu": 31, "friSat": 40, "weekly": 235 }
+        },
+        "2br": {
+          "default": { "sunThu": 46, "friSat": 56, "weekly": 342 }
+        },
+        "3br": {
+          "default": { "sunThu": 94, "friSat": 119, "weekly": 708 }
+        }
+      }
+    },
+    {
+      "dates": [
+        { "start": "2027-04-04", "end": "2027-06-27" },
+        { "start": "2027-10-01", "end": "2027-11-22" },
+        { "start": "2027-11-28", "end": "2027-12-16" }
+      ],
+      "rooms": {
+        "studio": {
+          "default": { "sunThu": 20, "friSat": 24, "weekly": 148 }
+        },
+        "1br": {
+          "default": { "sunThu": 39, "friSat": 48, "weekly": 291 }
+        },
+        "2br": {
+          "default": { "sunThu": 52, "friSat": 65, "weekly": 390 }
+        },
+        "3br": {
+          "default": { "sunThu": 106, "friSat": 133, "weekly": 796 }
+        }
+      }
+    },
+    {
+      "dates": [
+        { "start": "2027-02-28", "end": "2027-03-18" },
+        { "start": "2027-06-28", "end": "2027-09-04" }
+      ],
+      "rooms": {
+        "studio": {
+          "default": { "sunThu": 26, "friSat": 32, "weekly": 194 }
+        },
+        "1br": {
+          "default": { "sunThu": 52, "friSat": 64, "weekly": 388 }
+        },
+        "2br": {
+          "default": { "sunThu": 70, "friSat": 88, "weekly": 526 }
+        },
+        "3br": {
+          "default": { "sunThu": 152, "friSat": 188, "weekly": 1136 }
+        }
+      }
+    },
+    {
+      "dates": [
+        { "start": "2027-01-01", "end": "2027-01-02" },
+        { "start": "2027-03-19", "end": "2027-04-03" },
+        { "start": "2027-11-23", "end": "2027-11-27" },
+        { "start": "2027-12-17", "end": "2027-12-31" }
+      ],
+      "rooms": {
+        "studio": {
+          "default": { "sunThu": 30, "friSat": 37, "weekly": 224 }
+        },
+        "1br": {
+          "default": { "sunThu": 62, "friSat": 76, "weekly": 462 }
+        },
+        "2br": {
+          "default": { "sunThu": 86, "friSat": 108, "weekly": 646 }
+        },
+        "3br": {
+          "default": { "sunThu": 182, "friSat": 224, "weekly": 1358 }
+        }
+      }
+    }
+  ]
+}

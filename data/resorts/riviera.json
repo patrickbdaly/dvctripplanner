@@ -1,0 +1,68 @@
+{
+  "id": "riviera",
+  "name": "Riviera",
+  "fullName": "Disney's Riviera Resort",
+  "slug": "disneys-riviera-resort",
+  "location": "Orlando",
+  "region": "orlando",
+  "officialUrls": [
+    "https://disneyvacationclub.disney.go.com/destinations/list/florida/disney-riviera-resort"
+  ],
+  "photo": {
+    "file": "disneytouristblog/riviera-01.jpg",
+    "alt": "iconic sign at disneys riviera dvc resort",
+    "credit": "Tom Bricker/DisneyTouristBlog.com",
+    "creditUrl": "https://www.DisneyTouristBlog.com"
+  },
+  "views": [
+    { "id": "standard", "name": "Resort View", "shortName": "Resort", "code": "R" },
+    {
+      "id": "preferred",
+      "name": "Preferred View",
+      "shortName": "Preferred",
+      "code": "P"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "tower",
+      "name": "Tower Studio",
+      "shortName": "T",
+      "sleeps": 2,
+      "description": "Sleeps up to 2",
+      "views": ["standard"]
+    },
+    {
+      "id": "studio",
+      "name": "Deluxe Studio",
+      "shortName": "ST",
+      "sleeps": 5,
+      "description": "Sleeps up to 5",
+      "views": ["standard", "preferred"]
+    },
+    {
+      "id": "1br",
+      "name": "One-Bedroom Villa",
+      "shortName": "1B",
+      "sleeps": 5,
+      "description": "Sleeps up to 5",
+      "views": ["standard", "preferred"]
+    },
+    {
+      "id": "2br",
+      "name": "Two-Bedroom Villa",
+      "shortName": "2B",
+      "sleeps": 9,
+      "description": "Sleeps up to 9",
+      "views": ["standard", "preferred"]
+    },
+    {
+      "id": "3br",
+      "name": "Three-Bedroom Grand Villa",
+      "shortName": "3B",
+      "sleeps": 12,
+      "description": "Sleeps up to 12",
+      "views": ["standard"]
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "floridian",
+  "name": "Grand Floridian",
+  "fullName": "The Villas at Disney's Grand Floridian Resort & Spa",
+  "slug": "the-villas-at-disneys-grand-floridian-resort-and-spa",
+  "location": "Orlando",
+  "region": "orlando",
+  "officialUrls": [
+    "https://disneyvacationclub.disney.go.com/destinations/list/florida/villas-at-grand-floridian-resort-and-spa"
+  ],
+  "photo": {
+    "file": "magicguides/grand-floridian-01.jpg",
+    "alt": "front of the villas at disneys grand floridian dvc resort and spa",
+    "credit": "MagicGuides.com",
+    "creditUrl": "https://magicguides.com"
+  },
+  "views": [
+    { "id": "standard", "name": "Resort View", "shortName": "Resort", "code": "R" },
+    { "id": "lake", "name": "Preferred View", "shortName": "Preferred", "code": "P" },
+    {
+      "id": "themepark",
+      "name": "Theme Park View",
+      "shortName": "Theme Park",
+      "code": "TP"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "resort",
+      "name": "Resort Studio",
+      "shortName": "RS",
+      "sleeps": 5,
+      "description": "Sleeps up to 5",
+      "views": ["standard", "lake", "themepark"]
+    },
+    {
+      "id": "studio",
+      "name": "Deluxe Studio",
+      "shortName": "ST",
+      "sleeps": 5,
+      "description": "Sleeps up to 5",
+      "views": ["standard", "lake"]
+    },
+    {
+      "id": "1br",
+      "name": "One-Bedroom Villa",
+      "shortName": "1B",
+      "sleeps": 5,
+      "description": "Sleeps up to 5",
+      "views": ["standard", "lake"]
+    },
+    {
+      "id": "2br",
+      "name": "Two-Bedroom Villa",
+      "shortName": "2B",
+      "sleeps": 9,
+      "description": "Sleeps up to 9",
+      "views": ["standard", "lake"]
+    },
+    {
+      "id": "3br",
+      "name": "Three-Bedroom Grand Villa",
+      "shortName": "3B",
+      "sleeps": 12,
+      "description": "Sleeps up to 12",
+      "views": ["lake"]
+    }
+  ]
+}

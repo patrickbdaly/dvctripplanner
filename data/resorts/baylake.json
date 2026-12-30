@@ -1,0 +1,61 @@
+{
+  "id": "baylake",
+  "name": "Bay Lake Tower",
+  "fullName": "Bay Lake Tower at Disney's Contemporary Resort",
+  "slug": "bay-lake-tower-at-disneys-contemporary-resort",
+  "location": "Orlando",
+  "region": "orlando",
+  "officialUrls": [
+    "https://disneyvacationclub.disney.go.com/destinations/list/florida/bay-lake-tower-at-contemporary"
+  ],
+  "photo": {
+    "file": "disneytouristblog/baylake-01.jpg",
+    "alt": "bay lake tower at disneys contemporary resort overlooking bay lake",
+    "credit": "Tom Bricker/DisneyTouristBlog.com",
+    "creditUrl": "https://www.DisneyTouristBlog.com"
+  },
+  "views": [
+    { "id": "standard", "name": "Resort View", "shortName": "Resort", "code": "R" },
+    { "id": "lake", "name": "Preferred View", "shortName": "Preferred", "code": "P" },
+    {
+      "id": "themepark",
+      "name": "Theme Park View",
+      "shortName": "Theme Park",
+      "code": "TP"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "studio",
+      "name": "Deluxe Studio",
+      "shortName": "ST",
+      "sleeps": 4,
+      "description": "Sleeps up to 4",
+      "views": ["standard", "lake", "themepark"]
+    },
+    {
+      "id": "1br",
+      "name": "One-Bedroom Villa",
+      "shortName": "1B",
+      "sleeps": 5,
+      "description": "Sleeps up to 5",
+      "views": ["standard", "lake", "themepark"]
+    },
+    {
+      "id": "2br",
+      "name": "Two-Bedroom Villa",
+      "shortName": "2B",
+      "sleeps": 9,
+      "description": "Sleeps up to 9",
+      "views": ["standard", "lake", "themepark"]
+    },
+    {
+      "id": "3br",
+      "name": "Three-Bedroom Grand Villa",
+      "shortName": "3B",
+      "sleeps": 12,
+      "description": "Sleeps up to 12",
+      "views": ["lake", "themepark"]
+    }
+  ]
+}

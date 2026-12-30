@@ -1,0 +1,56 @@
+name: Wrong or missing points
+description: A number or date does not match Disney's points chart, or a chart is missing.
+labels: [points]
+body:
+  - type: markdown
+    attributes:
+      value: Thank you for helping. This page is public, so leave out your membership and reservation numbers.
+  - type: dropdown
+    id: resort
+    attributes:
+      label: Resort
+      options:
+        - Animal Kingdom
+        - Aulani
+        - Bay Lake Tower
+        - Beach Club
+        - BoardWalk
+        - Boulder Ridge
+        - Copper Creek
+        - Disneyland Hotel
+        - Fort Wilderness
+        - Grand Californian
+        - Grand Floridian
+        - Hilton Head
+        - Old Key West
+        - Polynesian
+        - Polynesian Island Tower
+        - Riviera
+        - Saratoga Springs
+        - Vero Beach
+        - More than one, or not listed
+    validations:
+      required: true
+  - type: input
+    id: dates
+    attributes:
+      label: Travel dates or year
+      placeholder: June 11 to 15, 2027
+    validations:
+      required: true
+  - type: input
+    id: room
+    attributes:
+      label: Room and view
+      placeholder: One-bedroom villa, standard view
+  - type: textarea
+    id: difference
+    attributes:
+      label: What does the site show, and what should it be?
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Where did you see the right number?
+      description: A link to Disney's chart helps most. It is fine to leave this empty.

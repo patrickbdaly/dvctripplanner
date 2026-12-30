@@ -1,0 +1,192 @@
+{
+  "resort": "disneyland",
+  "year": 2028,
+  "source": "https://documents.disneyvacationclub.com/vision-dam/digital/parks-platform/parks-global-assets/disney-vacation-club/guest-services/2028-VDH.pdf",
+  "periods": [
+    {
+      "dates": [{ "start": "2028-01-01", "end": "2028-01-31" }],
+      "rooms": {
+        "duo": {
+          "standard": { "sunThu": 10, "friSat": 13, "weekly": 76 },
+          "preferred": { "sunThu": 11, "friSat": 14, "weekly": 83 },
+          "garden": { "sunThu": 12, "friSat": 15, "weekly": 90 }
+        },
+        "studio": {
+          "standard": { "sunThu": 13, "friSat": 16, "weekly": 97 },
+          "preferred": { "sunThu": 15, "friSat": 19, "weekly": 113 },
+          "garden": { "sunThu": 19, "friSat": 23, "weekly": 141 }
+        },
+        "1br": {
+          "preferred": { "sunThu": 30, "friSat": 37, "weekly": 224 }
+        },
+        "2br": {
+          "preferred": { "sunThu": 43, "friSat": 53, "weekly": 321 }
+        },
+        "3br": {
+          "preferred": { "sunThu": 96, "friSat": 118, "weekly": 716 }
+        }
+      }
+    },
+    {
+      "dates": [
+        { "start": "2028-05-01", "end": "2028-05-22" },
+        { "start": "2028-08-16", "end": "2028-09-15" }
+      ],
+      "rooms": {
+        "duo": {
+          "standard": { "sunThu": 12, "friSat": 14, "weekly": 88 },
+          "preferred": { "sunThu": 13, "friSat": 15, "weekly": 95 },
+          "garden": { "sunThu": 14, "friSat": 17, "weekly": 104 }
+        },
+        "studio": {
+          "standard": { "sunThu": 15, "friSat": 18, "weekly": 111 },
+          "preferred": { "sunThu": 18, "friSat": 22, "weekly": 134 },
+          "garden": { "sunThu": 21, "friSat": 25, "weekly": 155 }
+        },
+        "1br": {
+          "preferred": { "sunThu": 33, "friSat": 40, "weekly": 245 }
+        },
+        "2br": {
+          "preferred": { "sunThu": 49, "friSat": 59, "weekly": 363 }
+        },
+        "3br": {
+          "preferred": { "sunThu": 106, "friSat": 128, "weekly": 786 }
+        }
+      }
+    },
+    {
+      "dates": [
+        { "start": "2028-02-01", "end": "2028-03-14" },
+        { "start": "2028-09-16", "end": "2028-09-30" }
+      ],
+      "rooms": {
+        "duo": {
+          "standard": { "sunThu": 13, "friSat": 15, "weekly": 95 },
+          "preferred": { "sunThu": 14, "friSat": 17, "weekly": 104 },
+          "garden": { "sunThu": 16, "friSat": 19, "weekly": 118 }
+        },
+        "studio": {
+          "standard": { "sunThu": 17, "friSat": 20, "weekly": 125 },
+          "preferred": { "sunThu": 20, "friSat": 24, "weekly": 148 },
+          "garden": { "sunThu": 24, "friSat": 28, "weekly": 176 }
+        },
+        "1br": {
+          "preferred": { "sunThu": 36, "friSat": 42, "weekly": 264 }
+        },
+        "2br": {
+          "preferred": { "sunThu": 52, "friSat": 61, "weekly": 382 }
+        },
+        "3br": {
+          "preferred": { "sunThu": 122, "friSat": 146, "weekly": 902 }
+        }
+      }
+    },
+    {
+      "dates": [
+        { "start": "2028-05-23", "end": "2028-05-31" },
+        { "start": "2028-10-01", "end": "2028-11-20" },
+        { "start": "2028-11-25", "end": "2028-12-17" }
+      ],
+      "rooms": {
+        "duo": {
+          "standard": { "sunThu": 14, "friSat": 16, "weekly": 102 },
+          "preferred": { "sunThu": 15, "friSat": 17, "weekly": 109 },
+          "garden": { "sunThu": 17, "friSat": 20, "weekly": 125 }
+        },
+        "studio": {
+          "standard": { "sunThu": 20, "friSat": 23, "weekly": 146 },
+          "preferred": { "sunThu": 23, "friSat": 26, "weekly": 167 },
+          "garden": { "sunThu": 28, "friSat": 32, "weekly": 204 }
+        },
+        "1br": {
+          "preferred": { "sunThu": 40, "friSat": 46, "weekly": 292 }
+        },
+        "2br": {
+          "preferred": { "sunThu": 60, "friSat": 69, "weekly": 438 }
+        },
+        "3br": {
+          "preferred": { "sunThu": 129, "friSat": 152, "weekly": 949 }
+        }
+      }
+    },
+    {
+      "dates": [{ "start": "2028-06-01", "end": "2028-08-15" }],
+      "rooms": {
+        "duo": {
+          "standard": { "sunThu": 16, "friSat": 18, "weekly": 116 },
+          "preferred": { "sunThu": 18, "friSat": 20, "weekly": 130 },
+          "garden": { "sunThu": 21, "friSat": 23, "weekly": 151 }
+        },
+        "studio": {
+          "standard": { "sunThu": 23, "friSat": 26, "weekly": 167 },
+          "preferred": { "sunThu": 26, "friSat": 29, "weekly": 188 },
+          "garden": { "sunThu": 31, "friSat": 34, "weekly": 223 }
+        },
+        "1br": {
+          "preferred": { "sunThu": 42, "friSat": 48, "weekly": 306 }
+        },
+        "2br": {
+          "preferred": { "sunThu": 65, "friSat": 73, "weekly": 471 }
+        },
+        "3br": {
+          "preferred": { "sunThu": 149, "friSat": 169, "weekly": 1083 }
+        }
+      }
+    },
+    {
+      "dates": [
+        { "start": "2028-03-15", "end": "2028-04-08" },
+        { "start": "2028-04-17", "end": "2028-04-30" }
+      ],
+      "rooms": {
+        "duo": {
+          "standard": { "sunThu": 16, "friSat": 19, "weekly": 118 },
+          "preferred": { "sunThu": 18, "friSat": 21, "weekly": 132 },
+          "garden": { "sunThu": 21, "friSat": 24, "weekly": 153 }
+        },
+        "studio": {
+          "standard": { "sunThu": 24, "friSat": 27, "weekly": 174 },
+          "preferred": { "sunThu": 27, "friSat": 30, "weekly": 195 },
+          "garden": { "sunThu": 31, "friSat": 35, "weekly": 225 }
+        },
+        "1br": {
+          "preferred": { "sunThu": 42, "friSat": 50, "weekly": 310 }
+        },
+        "2br": {
+          "preferred": { "sunThu": 65, "friSat": 75, "weekly": 475 }
+        },
+        "3br": {
+          "preferred": { "sunThu": 149, "friSat": 174, "weekly": 1093 }
+        }
+      }
+    },
+    {
+      "dates": [
+        { "start": "2028-04-09", "end": "2028-04-16" },
+        { "start": "2028-11-21", "end": "2028-11-24" },
+        { "start": "2028-12-18", "end": "2028-12-31" }
+      ],
+      "rooms": {
+        "duo": {
+          "standard": { "sunThu": 22, "friSat": 25, "weekly": 160 },
+          "preferred": { "sunThu": 24, "friSat": 27, "weekly": 174 },
+          "garden": { "sunThu": 26, "friSat": 30, "weekly": 190 }
+        },
+        "studio": {
+          "standard": { "sunThu": 28, "friSat": 31, "weekly": 202 },
+          "preferred": { "sunThu": 31, "friSat": 34, "weekly": 223 },
+          "garden": { "sunThu": 37, "friSat": 41, "weekly": 267 }
+        },
+        "1br": {
+          "preferred": { "sunThu": 54, "friSat": 62, "weekly": 394 }
+        },
+        "2br": {
+          "preferred": { "sunThu": 82, "friSat": 92, "weekly": 594 }
+        },
+        "3br": {
+          "preferred": { "sunThu": 174, "friSat": 204, "weekly": 1278 }
+        }
+      }
+    }
+  ]
+}

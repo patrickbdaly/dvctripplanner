@@ -1,0 +1,39 @@
+{
+  "id": "polynesian",
+  "name": "Polynesian",
+  "fullName": "Disney's Polynesian Villas & Bungalows",
+  "slug": "disneys-polynesian-villas-and-bungalows",
+  "location": "Orlando",
+  "region": "orlando",
+  "officialUrls": [
+    "https://disneyvacationclub.disney.go.com/destinations/list/florida/polynesian-villas-bungalows"
+  ],
+  "photo": {
+    "file": "disneytouristblog/polynesian-01.jpg",
+    "alt": "bungalows on the water at disneys polynesian villas and bungalows dvc resort",
+    "credit": "Tom Bricker/DisneyTouristBlog.com",
+    "creditUrl": "https://www.DisneyTouristBlog.com"
+  },
+  "views": [
+    { "id": "standard", "name": "Resort View", "shortName": "Resort", "code": "R" },
+    { "id": "lake", "name": "Preferred View", "shortName": "Preferred", "code": "P" }
+  ],
+  "rooms": [
+    {
+      "id": "studio",
+      "name": "Deluxe Studio",
+      "shortName": "ST",
+      "sleeps": 5,
+      "description": "Sleeps up to 5",
+      "views": ["standard", "lake"]
+    },
+    {
+      "id": "2br",
+      "name": "Two-Bedroom Bungalow",
+      "shortName": "2B",
+      "sleeps": 8,
+      "description": "Sleeps up to 8",
+      "views": ["lake"]
+    }
+  ]
+}

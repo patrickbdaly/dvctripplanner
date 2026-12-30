@@ -1,0 +1,23 @@
+name: Problem or question
+description: Something on the site does not work, looks wrong or is not clear.
+body:
+  - type: markdown
+    attributes:
+      value: You do not need to know how to code. This page is public, so leave out your membership and reservation numbers.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, or what would you like to know?
+      description: If something went wrong, say what you did and what you expected. You can paste a screenshot here.
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: Which page?
+      placeholder: https://dvctripplanner.com/compare
+  - type: input
+    id: device
+    attributes:
+      label: Which device and browser?
+      placeholder: iPhone, Safari

@@ -1,0 +1,145 @@
+{
+  "resort": "oldkeywest",
+  "year": 2027,
+  "source": "https://cdn1.parksmedia.wdprapps.disney.com/vision-dam/digital/parks-platform/parks-standard-assets/disney-vacation-club/points/2027_CLUB-OKW.pdf",
+  "periods": [
+    {
+      "dates": [{ "start": "2027-09-01", "end": "2027-09-30" }],
+      "rooms": {
+        "studio": {
+          "default": { "sunThu": 9, "friSat": 13, "weekly": 71 }
+        },
+        "1br": {
+          "default": { "sunThu": 20, "friSat": 25, "weekly": 150 }
+        },
+        "2br": {
+          "default": { "sunThu": 27, "friSat": 35, "weekly": 205 }
+        },
+        "3br": {
+          "default": { "sunThu": 46, "friSat": 56, "weekly": 342 }
+        }
+      }
+    },
+    {
+      "dates": [
+        { "start": "2027-01-01", "end": "2027-01-31" },
+        { "start": "2027-05-01", "end": "2027-05-14" }
+      ],
+      "rooms": {
+        "studio": {
+          "default": { "sunThu": 10, "friSat": 14, "weekly": 78 }
+        },
+        "1br": {
+          "default": { "sunThu": 23, "friSat": 26, "weekly": 167 }
+        },
+        "2br": {
+          "default": { "sunThu": 31, "friSat": 35, "weekly": 225 }
+        },
+        "3br": {
+          "default": { "sunThu": 50, "friSat": 59, "weekly": 368 }
+        }
+      }
+    },
+    {
+      "dates": [
+        { "start": "2027-05-15", "end": "2027-06-10" },
+        { "start": "2027-12-01", "end": "2027-12-23" }
+      ],
+      "rooms": {
+        "studio": {
+          "default": { "sunThu": 10, "friSat": 15, "weekly": 80 }
+        },
+        "1br": {
+          "default": { "sunThu": 25, "friSat": 28, "weekly": 181 }
+        },
+        "2br": {
+          "default": { "sunThu": 34, "friSat": 38, "weekly": 246 }
+        },
+        "3br": {
+          "default": { "sunThu": 53, "friSat": 64, "weekly": 393 }
+        }
+      }
+    },
+    {
+      "dates": [
+        { "start": "2027-02-01", "end": "2027-02-15" },
+        { "start": "2027-06-11", "end": "2027-08-31" }
+      ],
+      "rooms": {
+        "studio": {
+          "default": { "sunThu": 11, "friSat": 16, "weekly": 87 }
+        },
+        "1br": {
+          "default": { "sunThu": 26, "friSat": 30, "weekly": 190 }
+        },
+        "2br": {
+          "default": { "sunThu": 36, "friSat": 41, "weekly": 262 }
+        },
+        "3br": {
+          "default": { "sunThu": 56, "friSat": 69, "weekly": 418 }
+        }
+      }
+    },
+    {
+      "dates": [
+        { "start": "2027-10-01", "end": "2027-11-23" },
+        { "start": "2027-11-27", "end": "2027-11-30" }
+      ],
+      "rooms": {
+        "studio": {
+          "default": { "sunThu": 13, "friSat": 17, "weekly": 99 }
+        },
+        "1br": {
+          "default": { "sunThu": 28, "friSat": 34, "weekly": 208 }
+        },
+        "2br": {
+          "default": { "sunThu": 39, "friSat": 44, "weekly": 283 }
+        },
+        "3br": {
+          "default": { "sunThu": 59, "friSat": 71, "weekly": 437 }
+        }
+      }
+    },
+    {
+      "dates": [
+        { "start": "2027-02-16", "end": "2027-03-20" },
+        { "start": "2027-03-29", "end": "2027-04-30" },
+        { "start": "2027-11-24", "end": "2027-11-26" }
+      ],
+      "rooms": {
+        "studio": {
+          "default": { "sunThu": 15, "friSat": 19, "weekly": 113 }
+        },
+        "1br": {
+          "default": { "sunThu": 31, "friSat": 36, "weekly": 227 }
+        },
+        "2br": {
+          "default": { "sunThu": 42, "friSat": 49, "weekly": 308 }
+        },
+        "3br": {
+          "default": { "sunThu": 66, "friSat": 79, "weekly": 488 }
+        }
+      }
+    },
+    {
+      "dates": [
+        { "start": "2027-03-21", "end": "2027-03-28" },
+        { "start": "2027-12-24", "end": "2027-12-31" }
+      ],
+      "rooms": {
+        "studio": {
+          "default": { "sunThu": 22, "friSat": 26, "weekly": 162 }
+        },
+        "1br": {
+          "default": { "sunThu": 40, "friSat": 50, "weekly": 300 }
+        },
+        "2br": {
+          "default": { "sunThu": 57, "friSat": 65, "weekly": 415 }
+        },
+        "3br": {
+          "default": { "sunThu": 82, "friSat": 106, "weekly": 622 }
+        }
+      }
+    }
+  ]
+}

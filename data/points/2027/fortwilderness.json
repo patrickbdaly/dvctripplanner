@@ -1,0 +1,82 @@
+{
+  "resort": "fortwilderness",
+  "year": 2027,
+  "source": "https://cdn1.parksmedia.wdprapps.disney.com/vision-dam/digital/parks-platform/parks-standard-assets/disney-vacation-club/points/2027_CFW.pdf",
+  "periods": [
+    {
+      "dates": [{ "start": "2027-09-01", "end": "2027-09-30" }],
+      "rooms": {
+        "cabin": {
+          "default": { "sunThu": 15, "friSat": 18, "weekly": 111 }
+        }
+      }
+    },
+    {
+      "dates": [
+        { "start": "2027-01-01", "end": "2027-01-31" },
+        { "start": "2027-05-01", "end": "2027-05-14" }
+      ],
+      "rooms": {
+        "cabin": {
+          "default": { "sunThu": 16, "friSat": 19, "weekly": 118 }
+        }
+      }
+    },
+    {
+      "dates": [
+        { "start": "2027-05-15", "end": "2027-06-10" },
+        { "start": "2027-12-01", "end": "2027-12-23" }
+      ],
+      "rooms": {
+        "cabin": {
+          "default": { "sunThu": 18, "friSat": 21, "weekly": 132 }
+        }
+      }
+    },
+    {
+      "dates": [
+        { "start": "2027-02-01", "end": "2027-02-15" },
+        { "start": "2027-06-11", "end": "2027-08-31" }
+      ],
+      "rooms": {
+        "cabin": {
+          "default": { "sunThu": 20, "friSat": 24, "weekly": 148 }
+        }
+      }
+    },
+    {
+      "dates": [
+        { "start": "2027-10-01", "end": "2027-11-23" },
+        { "start": "2027-11-27", "end": "2027-11-30" }
+      ],
+      "rooms": {
+        "cabin": {
+          "default": { "sunThu": 22, "friSat": 25, "weekly": 160 }
+        }
+      }
+    },
+    {
+      "dates": [
+        { "start": "2027-02-16", "end": "2027-03-20" },
+        { "start": "2027-03-29", "end": "2027-04-30" },
+        { "start": "2027-11-24", "end": "2027-11-26" }
+      ],
+      "rooms": {
+        "cabin": {
+          "default": { "sunThu": 24, "friSat": 28, "weekly": 176 }
+        }
+      }
+    },
+    {
+      "dates": [
+        { "start": "2027-03-21", "end": "2027-03-28" },
+        { "start": "2027-12-24", "end": "2027-12-31" }
+      ],
+      "rooms": {
+        "cabin": {
+          "default": { "sunThu": 32, "friSat": 36, "weekly": 232 }
+        }
+      }
+    }
+  ]
+}

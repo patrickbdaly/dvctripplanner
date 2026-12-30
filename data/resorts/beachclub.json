@@ -1,0 +1,44 @@
+{
+  "id": "beachclub",
+  "name": "Beach Club",
+  "fullName": "Disney's Beach Club Villas",
+  "slug": "disneys-beach-club-villas",
+  "location": "Orlando",
+  "region": "orlando",
+  "officialUrls": [
+    "https://disneyvacationclub.disney.go.com/destinations/list/florida/beach-club-villas"
+  ],
+  "photo": {
+    "file": "disneytouristblog/beachclub-01.jpg",
+    "alt": "walkway with street lights to the blue disney beach club villas dvc resort",
+    "credit": "Tom Bricker/DisneyTouristBlog.com",
+    "creditUrl": "https://www.DisneyTouristBlog.com"
+  },
+  "views": [{ "id": "default", "name": "", "shortName": "", "code": "" }],
+  "rooms": [
+    {
+      "id": "studio",
+      "name": "Deluxe Studio",
+      "shortName": "ST",
+      "sleeps": 5,
+      "description": "Sleeps up to 5",
+      "views": ["default"]
+    },
+    {
+      "id": "1br",
+      "name": "One-Bedroom Villa",
+      "shortName": "1B",
+      "sleeps": 4,
+      "description": "Sleeps up to 4",
+      "views": ["default"]
+    },
+    {
+      "id": "2br",
+      "name": "Two-Bedroom Villa",
+      "shortName": "2B",
+      "sleeps": 8,
+      "description": "Sleeps up to 8",
+      "views": ["default"]
+    }
+  ]
+}

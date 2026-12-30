@@ -1,0 +1,167 @@
+{
+  "resort": "copper",
+  "year": 2028,
+  "source": "https://documents.disneyvacationclub.com/vision-dam/digital/parks-platform/parks-global-assets/disney-vacation-club/guest-services/WCC-2028.pdf",
+  "periods": [
+    {
+      "dates": [{ "start": "2028-09-01", "end": "2028-09-30" }],
+      "rooms": {
+        "studio": {
+          "default": { "sunThu": 13, "friSat": 15, "weekly": 95 }
+        },
+        "1br": {
+          "default": { "sunThu": 25, "friSat": 30, "weekly": 185 }
+        },
+        "2br": {
+          "default": { "sunThu": 35, "friSat": 40, "weekly": 255 }
+        },
+        "3br": {
+          "default": { "sunThu": 91, "friSat": 107, "weekly": 669 }
+        },
+        "2brcab": {
+          "default": { "sunThu": 84, "friSat": 100, "weekly": 620 }
+        }
+      }
+    },
+    {
+      "dates": [
+        { "start": "2028-01-01", "end": "2028-01-31" },
+        { "start": "2028-05-01", "end": "2028-05-14" }
+      ],
+      "rooms": {
+        "studio": {
+          "default": { "sunThu": 15, "friSat": 16, "weekly": 107 }
+        },
+        "1br": {
+          "default": { "sunThu": 30, "friSat": 34, "weekly": 218 }
+        },
+        "2br": {
+          "default": { "sunThu": 38, "friSat": 44, "weekly": 278 }
+        },
+        "3br": {
+          "default": { "sunThu": 101, "friSat": 116, "weekly": 737 }
+        },
+        "2brcab": {
+          "default": { "sunThu": 94, "friSat": 109, "weekly": 688 }
+        }
+      }
+    },
+    {
+      "dates": [
+        { "start": "2028-05-15", "end": "2028-06-10" },
+        { "start": "2028-08-09", "end": "2028-08-31" }
+      ],
+      "rooms": {
+        "studio": {
+          "default": { "sunThu": 16, "friSat": 17, "weekly": 114 }
+        },
+        "1br": {
+          "default": { "sunThu": 33, "friSat": 36, "weekly": 237 }
+        },
+        "2br": {
+          "default": { "sunThu": 41, "friSat": 47, "weekly": 299 }
+        },
+        "3br": {
+          "default": { "sunThu": 108, "friSat": 125, "weekly": 790 }
+        },
+        "2brcab": {
+          "default": { "sunThu": 101, "friSat": 117, "weekly": 739 }
+        }
+      }
+    },
+    {
+      "dates": [
+        { "start": "2028-02-01", "end": "2028-02-15" },
+        { "start": "2028-06-11", "end": "2028-08-08" },
+        { "start": "2028-12-01", "end": "2028-12-23" }
+      ],
+      "rooms": {
+        "studio": {
+          "default": { "sunThu": 17, "friSat": 18, "weekly": 121 }
+        },
+        "1br": {
+          "default": { "sunThu": 34, "friSat": 38, "weekly": 246 }
+        },
+        "2br": {
+          "default": { "sunThu": 43, "friSat": 49, "weekly": 313 }
+        },
+        "3br": {
+          "default": { "sunThu": 113, "friSat": 130, "weekly": 825 }
+        },
+        "2brcab": {
+          "default": { "sunThu": 107, "friSat": 121, "weekly": 777 }
+        }
+      }
+    },
+    {
+      "dates": [
+        { "start": "2028-10-01", "end": "2028-11-21" },
+        { "start": "2028-11-25", "end": "2028-11-30" }
+      ],
+      "rooms": {
+        "studio": {
+          "default": { "sunThu": 17, "friSat": 19, "weekly": 123 }
+        },
+        "1br": {
+          "default": { "sunThu": 35, "friSat": 42, "weekly": 259 }
+        },
+        "2br": {
+          "default": { "sunThu": 45, "friSat": 52, "weekly": 329 }
+        },
+        "3br": {
+          "default": { "sunThu": 120, "friSat": 137, "weekly": 874 }
+        },
+        "2brcab": {
+          "default": { "sunThu": 113, "friSat": 131, "weekly": 827 }
+        }
+      }
+    },
+    {
+      "dates": [
+        { "start": "2028-02-16", "end": "2028-04-08" },
+        { "start": "2028-04-17", "end": "2028-04-30" },
+        { "start": "2028-11-22", "end": "2028-11-24" }
+      ],
+      "rooms": {
+        "studio": {
+          "default": { "sunThu": 18, "friSat": 21, "weekly": 132 }
+        },
+        "1br": {
+          "default": { "sunThu": 37, "friSat": 43, "weekly": 271 }
+        },
+        "2br": {
+          "default": { "sunThu": 50, "friSat": 56, "weekly": 362 }
+        },
+        "3br": {
+          "default": { "sunThu": 128, "friSat": 147, "weekly": 934 }
+        },
+        "2brcab": {
+          "default": { "sunThu": 124, "friSat": 143, "weekly": 906 }
+        }
+      }
+    },
+    {
+      "dates": [
+        { "start": "2028-04-09", "end": "2028-04-16" },
+        { "start": "2028-12-24", "end": "2028-12-31" }
+      ],
+      "rooms": {
+        "studio": {
+          "default": { "sunThu": 25, "friSat": 28, "weekly": 181 }
+        },
+        "1br": {
+          "default": { "sunThu": 48, "friSat": 54, "weekly": 348 }
+        },
+        "2br": {
+          "default": { "sunThu": 64, "friSat": 72, "weekly": 464 }
+        },
+        "3br": {
+          "default": { "sunThu": 176, "friSat": 206, "weekly": 1292 }
+        },
+        "2brcab": {
+          "default": { "sunThu": 171, "friSat": 196, "weekly": 1247 }
+        }
+      }
+    }
+  ]
+}
