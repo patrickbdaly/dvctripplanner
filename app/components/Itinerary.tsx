@@ -46,9 +46,9 @@ function TripCard({ trip, number, now }: { trip: Trip; number: number; now?: Iso
     <article className={cx(card, 'break-inside-avoid overflow-hidden')}>
       <div className="flex items-start justify-between gap-4 p-4 sm:p-5">
         <div className="min-w-0">
-          <h3 className="text-sm font-semibold text-muted">
+          <h2 className="text-sm font-semibold text-muted">
             Trip #{number} - {longDate(trip.checkIn)}
-          </h3>
+          </h2>
           <p className="mt-1 text-lg leading-snug font-bold sm:text-xl">
             {resort ? (
               <Link className="hover:text-brand hover:underline" to={resortPath(resort)}>

@@ -1,4 +1,5 @@
 import { readdirSync } from 'node:fs';
+import AxeBuilder from '@axe-core/playwright';
 import { expect, test as base, type Page } from '@playwright/test';
 import cookies from '../fixtures/previous-site-cookies.json' with { type: 'json' };
 
@@ -6,7 +7,8 @@ import cookies from '../fixtures/previous-site-cookies.json' with { type: 'json'
 const NOW = new Date('2027-01-10T12:00:00-05:00');
 
 // Firefox logs an error for a photo or font that was still loading when the test left the page
-const LEFT_THE_PAGE = /ServiceWorker intercepted the request|download failed.*status=2152398850/;
+const LEFT_THE_PAGE =
+  /ServiceWorker intercepted the request|download failed.*status=2152398850|Image corrupt or truncated/;
 
 const test = base.extend<{ problems: string[] }>({
   // Every test also fails on an error in the console or a request to another site
@@ -149,6 +151,30 @@ test('a resort page opens on the current year', async ({ page }) => {
   await page.clock.setFixedTime(new Date('2028-03-01T12:00:00-05:00'));
   await page.goto('/resort/disneys-riviera-resort');
   await expect(page.getByRole('table')).toContainText('2028 vacation points per night');
+});
+
+test('there are no accessibility problems that a tool can find', async ({ page }) => {
+  const check = async (where: string) => {
+    const { violations } = await new AxeBuilder({ page }).analyze();
+    const found = violations.flatMap(({ id, nodes }) => nodes.map(({ html }) => `${id}: ${html}`));
+    expect(found, where).toEqual([]);
+  };
+  await page.goto('/');
+  await chooseDates(page);
+  await check('points table');
+  await addStudio(page);
+  await expect(page.getByRole('dialog')).toBeVisible();
+  await check('trip added');
+  await page.goto('/itinerary');
+  await check('itinerary');
+  await page.getByRole('button', { name: 'Save your plan' }).click();
+  await page.getByRole('button', { name: 'No', exact: true }).click();
+  await expect(page).toHaveURL('/itinerary/compare');
+  await check('compare');
+  for (const path of ['/dvc-point-charts', '/community', '/resort/disneys-riviera-resort']) {
+    await page.goto(path);
+    await check(path);
+  }
 });
 
 test('the guided tour starts and cleans up after itself', async ({ page }) => {
