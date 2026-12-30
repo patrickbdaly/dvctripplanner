@@ -204,6 +204,15 @@ test('every page works on its own and fits the screen', async ({ page }) => {
   }
 });
 
+test('a shared link has a preview', async ({ page, request }) => {
+  await page.goto('/resort/disneys-riviera-resort');
+  const tag = (name: string) => page.locator(`meta[property="og:${name}"]`).getAttribute('content');
+  expect(await tag('title')).toBe('DVC Trip Planner :: Riviera');
+  expect(await tag('url')).toBe('https://dvctripplanner.com/resort/disneys-riviera-resort');
+  const image = await request.get(new URL((await tag('image')) ?? '').pathname);
+  expect(image.headers()['content-type']).toBe('image/png');
+});
+
 test('the two misspelled addresses still lead to the right page', async ({ page }) => {
   await page.goto('/resort/disneys-polynesian-villas-and-bunglaows');
   await expect(page).toHaveURL('/resort/disneys-polynesian-villas-and-bungalows');
