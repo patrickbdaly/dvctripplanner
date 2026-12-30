@@ -11,6 +11,8 @@ const photos = existsSync('public/photos')
 export default defineConfig({
   // The React Router plugin builds pages and does not run under Vitest
   plugins: process.env.VITEST ? [] : [tailwindcss(), reactRouter()],
+  // The site has to come with the licenses of the packages in it. The font's is added after the build
+  build: { license: { fileName: 'licenses.txt' } },
   define: { __PHOTOS__: JSON.stringify(photos.map((file) => file.replaceAll('\\', '/'))) },
   test: {
     include: ['tests/**/*.test.ts'],

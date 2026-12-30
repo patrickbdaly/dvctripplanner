@@ -1,8 +1,13 @@
-// Runs after the build. Lists every page, script and font, so that all of them are available offline
+// Runs after the build. Adds the font's license to the others, and lists every page, script and font,
+// so that all of them are available offline
 import { createHash } from 'node:crypto';
-import { readdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { appendFileSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 
 const BUILD = 'build/client';
+
+// Vite only lists packages with code
+const font = readFileSync('node_modules/@fontsource-variable/figtree/LICENSE', 'utf8');
+appendFileSync(`${BUILD}/licenses.txt`, `\n## Figtree, the font (OFL-1.1)\n\n${font}`);
 
 const files = readdirSync(BUILD, { recursive: true, encoding: 'utf8' })
   .map((file) => file.replaceAll('\\', '/'))
