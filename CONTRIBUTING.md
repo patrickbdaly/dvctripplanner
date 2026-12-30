@@ -27,7 +27,8 @@ that will not be merged.
 1. Fork the repository and make a branch.
 2. Set it up as the [README](README.md#run-it) describes.
 3. Make the change. Add or update a test if it changes how something works.
-4. Run `npm run check`. If only the formatting fails, `npm run format` fixes it.
+4. Run `npm run check`, which needs Google Chrome and takes about a minute. If only the formatting
+   fails, `npm run format` fixes it.
 5. Open a pull request that says what changed and why. Add a screenshot if it changes how the site
    looks.
 

@@ -14,6 +14,9 @@ npm install
 npm run dev
 ```
 
+Then open http://localhost:5173. The resort photos are not in the repository, so the pages show none.
+The rest works the same.
+
 `npm run check` runs everything that runs on a pull request: formatting, lint, types, tests, the
 build, and browser tests of the finished site. The browser tests need Google Chrome. To also run them
 in Firefox and Safari's engine, run `npx playwright install webkit firefox` once and then
