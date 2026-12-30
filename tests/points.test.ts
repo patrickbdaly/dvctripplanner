@@ -1,4 +1,4 @@
-import { describe, expect, test } from 'vitest';
+import { describe, expect, test, vi } from 'vitest';
 import { pointsCharts } from '../app/lib/charts';
 import { priceStay } from '../app/lib/points';
 
@@ -23,10 +23,20 @@ describe('priceStay', () => {
     expect(priceStay('2027-12-31', '2028-01-02').points['saratoga-standard-studio']).toBe(40);
   });
 
-  test('leaves out resorts whose chart is missing for some nights', () => {
-    const priced = resortsIn(priceStay('2027-12-31', '2028-01-02').points);
-    expect(priced.size).toBe(15);
-    ['aulani', 'hiltonhead', 'vero'].forEach((resort) => expect(priced).not.toContain(resort));
+  test('leaves out resorts whose chart is missing for some nights', async () => {
+    const charts = await vi.importActual<typeof import('../app/lib/charts')>('../app/lib/charts');
+    vi.resetModules();
+    vi.doMock('../app/lib/charts', () => ({
+      ...charts,
+      pointsCharts: charts.pointsCharts.filter((c) => c.resort !== 'vero' || c.year !== 2028),
+    }));
+    const withoutVero = await import('../app/lib/points');
+    vi.doUnmock('../app/lib/charts');
+
+    const all = resortsIn(priceStay('2027-12-31', '2028-01-02').points);
+    const priced = resortsIn(withoutVero.priceStay('2027-12-31', '2028-01-02').points);
+    expect(all).toContain('vero');
+    expect(priced).toEqual(new Set([...all].filter((resort) => resort !== 'vero')));
   });
 
   test('prices nothing outside the published years', () => {
