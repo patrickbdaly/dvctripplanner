@@ -142,7 +142,7 @@ test('a resort page shows both years', async ({ page }) => {
   await page.goto('/resort/disneys-vero-beach-resort');
   await expect(page.getByRole('table')).toContainText('2027 vacation points per night');
   await page.getByRole('button', { name: '2028', exact: true }).click();
-  await expect(page.getByText('Disney has not published the 2028 points chart')).toBeVisible();
+  await expect(page.getByRole('table')).toContainText('2028 vacation points per night');
 });
 
 test('a resort page opens on the current year', async ({ page }) => {
