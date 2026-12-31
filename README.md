@@ -5,10 +5,8 @@
 
 # DVC Trip Planner
 
-A points calculator and trip planner for Disney Vacation Club members. This is the React rebuild of
+A points calculator and trip planner for Disney Vacation Club members, live at
 [dvctripplanner.com](https://dvctripplanner.com). It is a fully static site with no server.
-
-**Status:** all pages are built. This version is not live yet.
 
 ## Run it
 
